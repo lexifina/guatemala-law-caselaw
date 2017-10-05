@@ -1,0 +1,10 @@
+# Expediente 5288-2016
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Materia: Penal
+- Fallo: DENIEGA
+- Sentencia de 5 de octubre de 2017
+- Fuente: Gaceta Jurisprudencial No. 126
+
+Mauricio Rolando Izquierdo Ávila contra el Juez Tercero de Primera Instancia Penal, Narcoactividad y Delitos contra el Ambiente, del departamento de Guatemala. Presentado el uno de febrero de dos mil dieciséis en el Juzgado de Paz Penal de Faltas de Turno del Organismo Judicial y remitido, posteriormente, a la Sala de la Corte de Apelaciones del ramo Penal, de Procesos de Mayor Riesgo y de Extinción de Dominio. Resoluciones de veintisiete de enero de dos mil dieciséis, que declararon sin lugar los recursos de reposición interpuestos contra: a) resolución de esa misma fecha, por la cual no accedió a la solicitud de decretar la rebeldía que promovió contra Arne Rainer, Ute Maya y Maren Sigrid, todos de apellidos Sapper Cordua y b) decisión también de esa fecha en la cual revocó lo dispuesto el tres de noviembre de dos mil quince, que resolvía señalar audiencia de primera declaración de todos los imputados y no la reprogramó. Ambas resoluciones dictadas dentro del proceso penal tramitado contra: i) Karl Arne Sapper Quevedo, por los delitos de Caso especial de estafa, Alzamiento de bienes, Apropiación y retención indebidas, Falsedad ideológica y Uso de documentos falsificados; ii) Arne Rainer Sapper Cordua, por los delitos de Alzamiento de bienes, Apropiación y retención Indebidas, Falsedad ideológica, y Uso de documentos falsificados; iii) Ute Maya Sapper Cordua por los delitos de Alzamiento de bienes, Apropiación y retención indebidas, Falsedad ideológica y Uso de documentos falsificados; iv) Maren Sigrid Sapper Cordua, por los delitos de Alzamiento de bienes, Apropiación y retención Indebidas, Falsedad ideológica, Uso de documentos falsificados y v) Mario Renato Mancilla Cruz, por los delitos de Estafa mediante información contable y Falsedad ideológica.
