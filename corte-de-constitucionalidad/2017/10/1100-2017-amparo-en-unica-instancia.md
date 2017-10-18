@@ -1,0 +1,10 @@
+# Expediente 1100-2017
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Materia: Penal
+- Fallo: DENIEGA
+- Sentencia de 18 de octubre de 2017
+- Fuente: Gaceta Jurisprudencial No. 126
+
+Ricardo Alfonso y Alexander David, ambos de apellidos Cuxe Pérez contra la Corte Suprema de Justicia, Cámara Penal. Presentado el ocho de marzo de dos mil diecisiete, en esta Corte. Auto de siete de diciembre de dos mil dieciséis, dictado por la Corte Suprema de Justicia, Cámara Penal -autoridad objetada- que rechazó el recurso de casación que, por motivo de fondo, interpusieron los ahora postulantes contra el fallo emitido por la Sala Primera de la Corte de Apelaciones del ramo Penal, Narcoactividad y Delitos contra el Ambiente que acogió el recurso de apelación especial que, por motivo de fondo, instó el Ministerio Público, dentro del proceso penal incoado, contra los ahora accionantes por los delitos de Asesinato y Lesiones leves.
