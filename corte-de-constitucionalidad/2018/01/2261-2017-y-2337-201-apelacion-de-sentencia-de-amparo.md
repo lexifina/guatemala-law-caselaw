@@ -1,0 +1,8 @@
+# Expediente 2261-2017 Y 2337-2017
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 23 de enero de 2018
+- Fuente: Gaceta Jurisprudencial No. 127
+
+promovida por Hidroeléctrica El Cóbano, Sociedad Anónima, por medio de su Sub-Gerente General y Representante Legal, Carlos Pérez-Albert Sagnier, contra el Ministerio de Energía y Minas, el Ministro y Viceministro de dicha cartera ministerial. presentado el dos de junio de dos mil dieciséis, en la Sección de Amparo de la Corte Suprema de Justicia. B) i. notificación practicada el veintiuno de marzo de dos mil dieciséis, al Instituto Nacional de Electrificación -INDE-, de la resolución 1279 de dieciocho de enero de dos mil dieciséis, por medio de la cual, se autorizó la modificación al Contrato de Autorización Definitiva para la utilización de bienes de dominio público para la instalación de una Central Generadora de Hidroeléctrica, identificado con el número 43, suscrito entre el Ministerio de Energía y Minas y la entidad Hidroeléctrica El Cóbano, Sociedad Anónima; ii. la omisión de resolver la petición formulada por la entidad postulante, el uno de abril de dos mil dieciséis al referido Ministerio, referente a suscribir la escritura pública de modificación del Contrato de Autorización Definitiva para Utilizar Bienes de Dominio Público, para la instalación de una central generadora hidroeléctrica denominada Hidroeléctrica El Cóbano, “a pesar de haberse dado adecuado cumplimiento a los requisitos de ley y haber transcurrido el plazo indicado en el artículo 19 de la Ley General de Electricidad”.
