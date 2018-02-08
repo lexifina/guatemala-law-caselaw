@@ -1,0 +1,8 @@
+# Expediente 5312-2017
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 8 de febrero de 2018
+- Fuente: Gaceta Jurisprudencial No. 127
+
+acción de amparo promovida por la Superintendencia de Administración Tributaria, por medio de su Mandataria Especial Judicial con Representación, Adela Elizabeth Vásquez Lorenzo de Bracamonte, contra el Juez de Primera Instancia Penal en Materia Tributaria y Aduanera de Guatemala. presentado el catorce de septiembre de dos mil diecisiete, en el Centro de Servicios Auxiliares de la Administración de Justicia Penal del Organismo Judicial y posteriormente remitido a la Sala Segunda de la Corte de Apelaciones del ramo Penal, Narcoactividad y Delitos contra el Ambiente. B) señaló expresamente “resolución de veinticuatro de agosto de dos mil diecisiete, contenida en la carpeta 02046-2017-00144. C.I. 202-2017 de la Unidad de Comunicación: Jmarcos, emitida por el Juez de Primera Instancia Penal en Materia Tributaria y Aduanera de Guatemala, por medio de la cual declaró: ‘…IV) En cuanto a la audiencia oral solicitada, de conformidad con lo que establece el artículo 30 C, del Decreto 37-2016 del Congreso de la República de Guatemala, establece en su numeral dos, cual es el trámite que debe seguir el solicitante, estableciendo que a partir del día de recepción de la solicitud de la información financiera en poder de terceros, la Juzgadora tiene tres días para resolver, por la forma pedida no ha lugar, dejando sin efecto la audiencia señalada para el día cinco de septiembre de dos mil siete, la cual estaba señalada para las ocho horas…’”.
