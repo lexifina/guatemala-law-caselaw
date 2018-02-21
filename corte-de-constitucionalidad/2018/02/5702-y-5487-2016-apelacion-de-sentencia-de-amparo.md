@@ -1,0 +1,8 @@
+# Expediente 5702 Y 5487-2016
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 21 de febrero de 2018
+- Fuente: Gaceta Jurisprudencial No. 127
+
+acción constitucional de esa naturaleza, promovida por la Asociación de Enfermos Renales de Guatemala, por medio del Presidente de su Junta Directiva y Representante Legal, Ángel Mario Palma Salguero, contra la Unidad Nacional de Atención al Enfermo Renal Crónico del Ministerio de Salud Pública y Asistencia Social. presentado el nueve de diciembre de dos mil quince, ante el Juzgado de Primera Instancia de Trabajo y Previsión Social del departamento de Escuintla y remitido, posteriormente, al Juzgado de Primera Instancia Civil y Económico Coactivo del departamento de Escuintla y, por designación de esta Corte, al Juzgado Séptimo de Primera Instancia Civil del departamento de Guatemala. B) “a) EL CIERRE Y CESE de manera definitiva de la prestación del servicio de hemodiálisis a los pacientes que se abocan a recibir el mismo en la unidad nacional de atención al enfermo renal crónico –UNAERC-.; b) EL DESABASTECIMIENTO de los insumos y medicamentos que se utilizan en los tratamientos de hemodiálisis que se realizan en los pacientes y c) LA DISPOSICIÓN ARBITRARIA QUE ORDENA EL TRASLADO DE LOS PACIENTES DE LA UNIDAD NACIONAL DE ATENCIÓN AL ENFERMO RENAL CRONICO con sede en Escuintla hacia la sede de dicha institución ubicada en la novena avenida tres guión cuarenta de la zona uno de la ciudad de Guatemala, departamento de Guatemala, en donde se encuentra la sede central de dicha institución”.
