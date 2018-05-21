@@ -1,0 +1,12 @@
+# Expediente 177-2018
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 21 de mayo de 2018
+- Fuente: Gaceta Jurisprudencial No. 128
+
+SIN LUGAR Promovida por el Tribunal Supremo Electoral, contra el Ministro de Finanzas Públicas. Presentado el uno de marzo de dos mil diecisiete en la Corte Suprema de Justicia. La amenaza de que la autoridad denunciada aplique la Ley Orgánica del Presupuesto, contenida en el Decreto 101-97 del Congreso de la República de Guatemala, específicamente las siguientes disposiciones: “…Artículo 4, Rendición de cuentas, numeral 2), en la parte que dice ´productos y resultados que miden el impacto de las políticas públicas.’ Artículo 4, Rendición de cuentas, numeral 3): ‘número de beneficiarios, ubicación y mecanismos de cumplimiento de metas’. Artículo 8. Vinculación plan-presupuesto, primer párrafo, en la parte que dice ‘son la expresión anual de los planes del Estado’. Artículo 12. ‘En los presupuestos de egresos se utilizará una estructura programática coherente con las políticas, planes de acción del Gobierno y planes de desarrollo territorial, de conformidad con lo que desarrolle el reglamento respectivo, este identificará: la producción de bienes y servicios, la gestión por resultados de los organismos y entes del sector público, la incidencia económica, social y financiera de la ejecución de los gastos, la vinculación con sus fuentes de financiamiento y con el ámbito geográfico de la inversión pública y el aseguramiento en la calidad de gasto público.’ Artículo 20 que establece: ‘El Organismo Ejecutivo, a través de sus dependencias especializadas, practicará una evaluación anual del cumplimiento de los planes y políticas nacionales y del desarrollo general del país. En función de los resultados de esa evaluación dictará las políticas presupuestarias y los lineamientos generales.
+
+Sobre estas bases las entidades prepararán sus presupuestos de prioridades presupuestarias en general, y de planes y programas de inversión pública, en particular para la formulación del proyecto de presupuesto general de ingresos y egresos del estado’.
+
+Artículo 53 Bis, tercer párrafo que establece: ‘vincular los programas o proyectos con las políticas públicas y prioridades nacionales, así como contar con la opinión técnica favorable de la Secretaría de Planificación y Programación de la Presidencia que debe emitir en un plazo no mayor de quince (15) días…”
