@@ -1,0 +1,8 @@
+# Expediente 4383-2017
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 12 de junio de 2018
+- Fuente: Gaceta Jurisprudencial No. 128
+
+CON LUGAR Promovida por José David Osorio Lémus, Nilton Yoni Monzón Mejía, Irma Ninete Grajeda Hernández, Mario René Romero Nova, Elman Rocael Cruz Veliz, María Palmerinda Guzmán Sagastume de López y/o María Palmira Guzmán Sagastume de López, Arabella Geovanna Flores Ruiz, Ana Vidalía Morales Muralles de Morales, Elisa María Pedrozza Lemus y/o Elisa María Pedrozza Lemus, Gonzalo Vargas Agustín, Byron René Cabrera Oliva, Emerson Efrén Figueroa Mejía, Otto Dany Pineda Orellana, José Abelino Oliva Zacarías, José Wenceslao Hernández Vásquez, Víctor Manuel Chen Xol, Miguel Ángel Aldana Hernández, Juan Alfonso Ramírez Sajché, Irma Yolanda Barillas Cordón, Luis Aroldo Ramírez Rodas y/o Luis Arnoldo Ramírez Rodas, Pedro Antonio Valenzuela Lima, Amelita Emilda Cerna Suárez, Ángel Ventura Miguel, Mérida Griselda Franco y Cesar de Jesús Portillo Portillo, contra la Sala Regional Mixta del departamento de Izabal. Presentado el veintisiete de julio de dos mil dieciséis, en la Corte Suprema de Justicia, Cámara de Amparo y Antejuicio. Sentencia del nueve de mayo de dos mil dieciséis, dictada por la Sala Regional Mixta de la Corte de Apelaciones del departamento de Izabal, que confirmó la del tres de noviembre de dos mil catorce, emitida por el Juez de Primera Instancia de Trabajo y Previsión Social del departamento de Izabal, que declaró sin lugar la demanda ordinaria laboral de reclamación de pago de bonificación incentivo, que los postulantes instaron en contra de la Empresa Portuaria Nacional Santo Tomás de Castilla.
