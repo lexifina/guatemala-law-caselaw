@@ -1,0 +1,8 @@
+# Expediente 492-2018
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 28 de junio de 2018
+- Fuente: Gaceta Jurisprudencial No. 128
+
+SIN LUGAR Promovida por Otto Rolando Gómez García, en su calidad de Mandatario Especial Judicial con Representación de Marvin Montiel Marín, contra la Jueza Primera de Primera Instancia Penal, Narcoactividad y Delitos contra el Ambiente de Proceso de Mayor Riesgo, Grupo “A” del departamento de Guatemala. Presentado el siete de septiembre de dos mil diecisiete, en el Centro de Servicios Auxiliares de la Administración de Justicia Penal y remitido, posteriormente, a la Sala Segunda de la Corte de Apelaciones del ramo Penal, Narcoactividad y Delitos contra el Ambiente. auto de seis de septiembre de dos mil diecisiete, dictado por la Jueza Primera de de Primera Instancia Penal, Narcoactividad y Delitos contra el Ambiente de Proceso de Mayor Riesgo, Grupo “A” del departamento de Guatemala, que declaró sin lugar la reposición interpuesta por Otto Rolando Gómez García –postulante–, en su calidad de abogado defensor de Marvin Montiel Marín –de quien comparece como Mandatario Especial Judicial en la presente acción–, Sara Elizabeth Cruz Mansilla y Jesús Ariel Morales, contra la resolución que no acogió las solicitudes que formuló de: “a) traslado de centro de privación preventiva de libertad de dos de los procesados; b) suspensión de la audiencia de primera declaración de los patrocinados del ahora accionante y fijación de un plazo para que la defensa se impusiera de las actuaciones; y c) negativa a proporcionar copia certificada de todo lo que consta en el proceso seguido contra los sindicados”
