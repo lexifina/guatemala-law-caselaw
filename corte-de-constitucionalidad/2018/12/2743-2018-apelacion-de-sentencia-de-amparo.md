@@ -1,0 +1,8 @@
+# Expediente 2743-2018
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 11 de diciembre de 2018
+- Fuente: Gaceta Jurisprudencial No. 130
+
+Apelación de sentencia de Amparo promovida por Pídelo Ya Punto Com, Sociedad Anónima, contra el Juez Quinto de Trabajo y Previsión Social del departamento de Guatemala, b.1) notificación practicada a la accionante, el dieciséis de agosto de dos mil diecisiete, en la dieciocho calle Boulevard Los Próceres, veinticuatro - veinte de la zona diez, Zentro Plaza, Bodega número ocho, del municipio y departamento de Guatemala -primer acto reclamado-; b.2) acta de requerimiento de pago y verificación de cumplimiento de orden judicial de dieciséis de agosto de dos mil diecisiete, efectuada en la dirección relacionada -segundo acto reclamado-; b.3) resolución de doce de mayo de dos mil diecisiete tercer acto reclamado-, dictada por la autoridad cuestionada por la que ordenó el embargo de bienes y cuentas bancarias, propiedad de la entidad postulante y, b.4) acta de requerimiento de pago y verificación de cumplimiento de orden judicial de dieciséis de agosto de dos mil diecisiete, específicamente su punto tercero -cuarto acto reclamado-, por el que ejecuta la orden de embargo de cuentas bancarias, propiedad de la amparista; todas proferidas dentro de la ejecución en la vía de apremio que insto Amparo de Jesús Santos Guzmán de Pérez promovió contra la entidad Pídelo Ya Punto Com, Sociedad Anónima, derivado de la sentencia dictada en el juicio ordinario laboral de reclamación de pago de prestaciones laborales que se tramitó contra la Sociedad amparista.
