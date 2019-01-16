@@ -1,0 +1,9 @@
+# Expediente 1573-2016
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: OTORGA
+- Sentencia de 16 de enero de 2019
+- Fuente: Gaceta Jurisprudencial No. 131
+
+Promovida por el Registro Nacional de las Personas –RENAP–, contra la Sala Tercera de la Corte de Apelaciones de Trabajo y Previsión Social. Presentado el dos de febrero de dos mil quince, en el Juzgado de Paz Penal de Faltas de Turno del municipio y departamento de Guatemala y, posteriormente, remitido a la Corte Suprema de Justicia, Cámara de Amparo y Antejuicio. Resolución de catorce de julio de dos mil catorce, dictada por la Sala denunciada, que declaró con lugar parcialmente el recurso de apelación que interpuso la accionante, y confirmó parcialmente la emitida por el Juzgado Sexto de Trabajo y Previsión Social del departamento de Guatemala, que declaró con lugar las diligencias de reinstalación que contra el ahora postulante promovieron Noé Nehemías Navarro Orozco, Fraxedes Joaquín Reynoso Chún, Sergio René Díaz Sandoval, Flavio Calel Osorio, Gerson Roberto Camey Ortiz, Noel Román López Girón, Darwin Joel Escobedo Vicente, Jacinto Apolonio Méndez Domingo, Brenda Elizabeth García López, Jennifer Celeste Amarilys Bac Chocooj, Federico Estrada Zamora, Eva del Rosario Suy Cutuc, Herbert Antonio Galindo Ramazzini, Luis Alberto Prado Quintanilla, y Sonia Evelyn Ocaña Chuquiej y revocó la reinstalación de Josefina Mercedes Tzoy Castro, María Isabel Leplomet Quevedo, Mayra Isolde Natshaara Del Valle, Mario Waldemar Iglesias Esteban y Raúl Fernando Chiu López; en cuanto a Keneth Alexis Marroquín Calderón quedó fuera del proceso subyacente, aunado a ello ocupó un puesto de confianza y respecto a José Luis Ttzunux Sic no figuró como parte dentro del proceso que subyace al amparo.
