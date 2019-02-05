@@ -1,0 +1,9 @@
+# Expediente 4095-2018
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: OTORGA
+- Sentencia de 05 de febrero de 2019
+- Fuente: Gaceta Jurisprudencial No. 131
+
+Promovida por la Municipalidad de Santo Tomás La Unión del departamento de Suchitepéquez, contra la Sala Cuarta de la Corte de Apelaciones de Trabajo y Previsión Social. Presentado el veintiocho de junio de dos mil diecisiete, en la Sección de Amparo de la Corte Suprema de Justicia. Auto de dieciocho de mayo de dos mil diecisiete, dictado por la Sala Cuarta de la Corte de Apelaciones de Trabajo y Previsión Social, que confirmó el emitido el uno de febrero de dos mil diecisiete, por el Juzgado de Primera Instancia de Trabajo y Previsión Social del departamento de Suchitepéquez, que declaró con lugar la denuncia de despido y solicitud de reinstalación promovida contra la ahora amparista por Claudia Violeta Alvarez Paz, Eluvia Maribel Paz Colop, Vilma Noemi Tebalán Gonzáles, Vilma Damaris Tahay Hernández de Tebalán, León García Ramírez, Harold Delfino Padilla Larios, Dévora Cecilia Baquiax Sop, Darvin Alexander Blanco Mazariegos, Juán José Ernesto Yol Xivir, Antonio Esequías Tambríz y Tambríz, Ruti Elizandra Escobar Tiu, Manuela Yac Zapil de Sop, Ana Lucía Rosales Estrada, Margaret Yessenia Chavaloc Chay, Lisbeth Argentina Batz Quixtán, Juana Elizabet Sop Chávez de Pérez, Yushil Alexka Tanahuvia Letona, Glendy Yuleimy de León, Dori Maricarmen Sandoval Villagran, Edy Ottoniel Machic Tumax, Nadia Daniela Pacheco Monterroso de Chávez, Gloria Esperanza González López, Jessica Brisela Cifuentes Castro, María Isabel García Batz de Par, Nancy Celeste Tax García, Juán Anibal Tax García, Marta Alicia Hernandez Yax de López, María Elizabet Ixcol González de Ixquiactap y Loreta Barreno Quiej.
