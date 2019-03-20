@@ -1,0 +1,11 @@
+# Expediente 4609-2017
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: DENIEGA
+- Sentencia de 20 de marzo de 2019
+- Fuente: Gaceta Jurisprudencial No. 131
+
+Promovido por Alfonso Carrillo Marroquín contra el Presidente de la República de Guatemala y el Congreso de la República de Guatemala.
+
+Presentado el veintiuno de septiembre de dos mil diecisiete, en esta Corte. a) referente al Presidente de la República de Guatemala: i) el planteamiento “ilegal”, ante la Organización de Naciones Unidas, de una controversia con la finalidad de pedir revisión, enmienda, modificación, nulidad, terminación, suspensión o denuncia del Acuerdo entre la organización mencionada y el Gobierno de Guatemala, relativo al establecimiento de una Comisión Internacional contra la Impunidad en Guatemala y; ii) el planteamiento ilegal, ante la Organización de Naciones Unidas de una controversia con la finalidad de pedir la remoción del jefe de la Comisión anteriormente relacionada; b) en relación al Congreso de la República de Guatemala: i) la amenaza cierta e inminente de que este, se integre ilegalmente con Diputados que tengan conflicto de interés de conformidad con el artículo 98 de la Ley Orgánica del Congreso, inciso b) del artículo 18 de la Ley de Probidad y Responsabilidad de Funcionarios y Empleados Públicos y 22 y 23 de la Ley del Organismo Judicial; con el propósito de conocer y eventualmente aprobar en perjuicio de los intereses de la nación y sus habitantes, reformas al Decreto 35-2007 del Congreso de la República que aprobó el Acuerdo entre la Organización de Naciones Unidas y el Gobierno de Guatemala relativo al Establecimiento de una Comisión contra la Impunidad en Guatemala; ii) la amenaza cierta e inminente de que este, se integre ilegalmente con Diputados que tengan conflicto de interés de conformidad con el artículo 98 de la Ley Orgánica del Congreso, inciso b) del artículo 18 de la Ley de Probidad y Responsabilidad de Funcionarios y Empleados Públicos y 22 y 23 de la Ley del Organismo Judicial; con el propósito de conocer y eventualmente aprobar en perjuicio de los intereses de la nación y sus habitantes, reformas a las leyes de la República, que busquen restringir o debilitar el ejercicio de las funciones de la Comisión Internacional contra la Impunidad en Guatemala.
