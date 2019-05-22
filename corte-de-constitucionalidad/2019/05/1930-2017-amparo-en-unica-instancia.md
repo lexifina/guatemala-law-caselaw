@@ -1,0 +1,8 @@
+# Expediente 1930-2017
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Sentencia de 22 de mayo de 2019
+- Fuente: Gaceta Jurisprudencial No. 132
+
+Amparo en Única Instancia promovida por la Superintendencia de Administración Tributaria, contra la Corte Suprema de Justicia, Cámara Civil.
