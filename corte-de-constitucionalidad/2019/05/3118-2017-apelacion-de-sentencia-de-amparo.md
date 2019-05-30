@@ -1,0 +1,8 @@
+# Expediente 3118-2017
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 30 de mayo de 2019
+- Fuente: Gaceta Jurisprudencial No. 132
+
+Apelación de sentencia de Amparo promovida por Juan Alberto Coromac Ambrosio contra la Sala Segunda de la Corte de Apelaciones del ramo Civil y Mercantil.
