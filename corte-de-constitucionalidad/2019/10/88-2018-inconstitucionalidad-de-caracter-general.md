@@ -1,0 +1,12 @@
+# Expediente 88-2018
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Inconstitucionalidad de Carácter General
+- Sentencia de 23 de octubre de 2019
+- Fuente: Gaceta Jurisprudencial No. 134
+
+Inconstitucionalidad general parcial promovida por Guillermo Toxcon Alvarado y Héctor Rolando Hernández Cristal, objetando: I. La frase “(…) no podrán (…)”, contenida en la literal c) del Artículo 5º; II. la literal
+
+f) del Artículo 9º; III. el apartado “(…) los interesados deberán hacer efectivo el pago de una tasa municipal para el funcionamiento de los establecimientos regulado en el presente reglamento, de conformidad con el siguiente cuadro, dicha tasa será revisada por el Concejo Municipal de forma periódica para su actualización. Grupo – Tipo de establecimiento – Montos a cancelar // Expendio y consumo de comidas – Restaurantes – Q1,000.00 a 20,000.00 // Cafeterías y comedores – Q300.00 a Q1000.00 // Consumo de licores – Bares y Cantinas – Q5,000.00 a 20,000.00 // Discotecas Q10,000.00 a 20,000.00 (…) // Hospedaje – Pensiones y/o similares – Q5,000.00 a Q10,000.00 // Hoteles Q5,000.00 a Q10,000.00 // Autohoteles – Q5,000.00 A Q10,000.00”, contenido en el Artículo 12; IV. Artículo 15; V. el apartado “(…) se confiscará la mercadería y se guardará el mismo a costa del propietario en bodegas municipales en donde se pagará un almacenaje diario, previa orden del Juez de Asuntos Municipales y con el apoyo de la Policía Nacional.” comprendido en la literal b) del Artículo 16 y las literales c), d) y e) del mismo precepto legal; todos contenidos en el Punto Octavo del Acta cero setenta – dos mil diecisiete (070-2017), que documenta la Sesión Pública Ordinaria celebrada por la Corporación Municipal de la Ciudad de Tecpán Guatemala, departamento de Chimaltenango, el diecisiete de julio de dos mil diecisiete y publicado en el Diario de Centro América el treinta y uno de ese mismo mes y año, contentivo del “Reglamento para el Funcionamiento de Establecimientos Abiertos al Público, Permanentes y Eventuales, que Expendan Bebidas Alcohólicas y/o Fermentadas; Establecimientos en donde Funcionen Rocolas, Equipos de Sonido, Altoparlantes y/o similares. Así como los Expendios de Comida en General; los Hoteles, Auto Hoteles, Pensiones y/o similares, que Expendan Bebidas Alcohólicas y/o Fermentadas, para el Municipio de Tecpán Guatemala, departamento de Chimaltenango”.
+
+Los postulantes actuaron con el auxilio profesional de los Abogados María Amalia Reyes Urizar, Héctor Oswaldo Subuyuc Hernández y Cristian Owaldo Otzin Poyón.
