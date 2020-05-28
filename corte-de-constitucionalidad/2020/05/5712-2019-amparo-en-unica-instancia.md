@@ -1,0 +1,8 @@
+# Expediente 5712-2019
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Sentencia de 28 de mayo de 2020
+- Fuente: Gaceta Jurisprudencial No. 136
+
+Promovido por Exprescom Guatemala, Sociedad Anónima, contra la Corte Suprema de Justicia, Cámara Civil.
