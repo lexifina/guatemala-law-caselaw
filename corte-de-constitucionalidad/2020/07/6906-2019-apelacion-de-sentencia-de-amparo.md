@@ -1,0 +1,8 @@
+# Expediente 6906-2019
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 9 de julio de 2020
+- Fuente: Gaceta Jurisprudencial No. 137
+
+Promovida por Silvia Elizabeth Velásquez Vicente de Domingo, Herson Jouny López Orózco, Edgar Obdulio Chávez Mejía, Elsa Florinda Navarro Bautista, Udi Erwin Agustín López, Walfre Ubaldo Barrios López, Nery Orlando Zaldaña, Cristhel Carolla Flores Chávez, Iginia Gabriela Pérez Jacobo, Wendy Maricela López Vásquez, Priscila Yaneth Pereira Baltazar, Evelin Yaneth Escobar Pérez de Morales, Cecilia Sujeili Ruíz Orozco, Nanci Paola Monteros Gonzáles de Escobar, José Mario Monteros Tomas, Madlym Roxana Ruíz De León, Orfilia Felícita Ruíz De León, Azucely Madaly Hidalgo Fuentes, Urizar Gabriel Orozco López, Silverio Alberto Aguilar Valdez, Deodoro Agustín Cinto Pérez, Teófilo Fernando Díaz Aguilar, Nicolás Gómez Gómez, Nelson Darío López Matul, Leonel Francisco López Velásquez, Francisco Juventino Pedro Hernández, Selvin Osvely Velásquez Barrios, Moisés Gadiel Barrios Páz, Carmen Amelia Ochoa de Barrios, Osmar Otoniel Escobar Barrios, Rony Eleodoro Cinto Méndez, Telma Damaris Vásquez Reyna, Gloria Julia López Mejía, Manrique Florentín Soto Aguilar, Fares Emanuel Vásquez López, Adonías Efrén González Domínguez, Libny Berenisse Ávila Mazariegos, Romain Oved Cipriano Velásquez, Flavio de Jesús López, Wuanner Federico Méndez Vásquez, Alfredo Alberto Santos Velásquez, Karen Elizabet Méndez Cinto y Marlon Emanuel Campos –en quien se unificó personería–, contra la Sala Mixta de la Corte de Apelaciones del departamento de San Marcos.
