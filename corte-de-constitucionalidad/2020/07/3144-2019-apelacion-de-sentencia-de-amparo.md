@@ -1,0 +1,8 @@
+# Expediente 3144-2019
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 27 de julio de 2020
+- Fuente: Gaceta Jurisprudencial No. 137
+
+Promovida por Mirna Conzuelo Díaz Velásquez de Macario, Alba Gabriela Cutzal Arriaga, Lisseth Esmeralda Méndez Rosales, Eduardo Alejandro Álvarez Morales, Sonia Floridalma Calderón Dávila, Mynor René Coyoy Ruano, Bertha Alicia Socop Chávez, Ángel Rosalío Toj López, Augusto Geovanni Paredes Estrada, Karla Patricia López Troccoli, Mayra Korina Higueros Rodas, Julio Oswaldo Reyes Ochoa, Elsa Patricia Yax Chicop de Borrayo, Monica Lissette Mazariegos Vidaurre, Cándida Luz Calderón Archila de Castañeda, Petuel Nehemías Guzmán Cardoza, Jorge Augusto Valenzuela Cruz, Elvia Aminta Grijalva Guerra, Argelia Asunción Juárez Solares, Lubia María Reynoso Lemus de Benavente, Edna Emperatriz Ajin López de Mogollón, Erick Orlando Guzmán Hernández, Jeda Ileana Godoy Vargas de Chinchilla, Nery Gudiel Paniagua Vásquez, Mauricio Antonio Cardona Pérez, Edelman Bernabé Chopén Hernández, Ana Gabriela Cifuentes Choché, Fredy Rolando Mack Zabala, Juan Manuel Pixtum Rosario, Heidy Karin García Monzón de Rodríguez, Mario Alfredo Váldez Corona, Marlyn Fabiola Antón Cabrera de Fernández, Josué Isaac Guzmán Gómez, José Arturo Sosa Marquez, Olga Azucena Radi Beteta, César Arturo García Pérez, Soraida Judith Rojas Cazún de Álvarez, Edgar Ricardo León Ruano, Ileana Lucrecia Ortiz Mena, Carmen Guadalupe Woc Samayoa, Luis Antonio Conde Cifontes, Claudio Estuardo Rivera López, Carlos Fernando Ávila López, Ernesto Samuel Álvarez Morales y Jashua Alexander Turnil Elias, contra el Instituto Guatemalteco de Seguridad Social.
