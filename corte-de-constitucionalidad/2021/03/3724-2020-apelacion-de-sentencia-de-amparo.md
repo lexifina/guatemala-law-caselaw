@@ -1,0 +1,8 @@
+# Expediente 3724-2020
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 1 de marzo de 2021
+- Fuente: Gaceta Jurisprudencial No. 139
+
+Promovida por Sindy Patricia Recinos Reynoso, Dayanna Priscilla García Salazar, Bayron Gonzalo Zepeda Hernández, Jorge Arnulfo Marroquín Jiménez, Sergio Manuel López Cervantes, María Antonieta López de Mantar, Rudy Filemón López Díaz, Lourdes Haydee Alegría Sánchez de Palma, Rudy Ariel Martínez Quintana, Elvia Cecibel Muñoz Ibarra, Irma Judith Campos Duarte de Reyes, Nery Raúl Palma Salguero, Jorge Alley Charles Brownfield, Nathaly Del Rosario Villagrán Nimatuj de Samayoa, Daniel Vladimir García Herrera, Deylin José Manuel Oroxom Méndez, Carmen Giovani López García, Luis Enrique Yol Ramírez, Lorena Del Rosario Larios Ramos, Mirna Lucero Barrundia Recinos, Karla Yohana Aguirre Ávila, Lester Geovani González Peres, Mario Rodolfo Castillo Cáceres, Oscar Bernardo Girón Canil, Roger Waldemar Reyes Cifuentes, Mailin Arelí Duarte Carrillo, María Isabel Pereira, Ricardo Alexander Gatica Santos, María Gabriela López Mejía, Erick Estuardo Méndez Castro, Rosa María García de Mancilla, María Ismelda MARZO2021 Unidad de Gaceta y Jurisprudencia Corte de Constitucionalidad 11 avenida 9-37 zona 1 Marín Ortega, Alfredo Leonardo Martínez, María Luisa Patzán De León, César Orlando Figueroa Rodas, Erick Baltazar García Chajón, Selfida Patricia Monzón Mijangos, Mishel Andreina Rosales Pérez, Laura Chete Sandoval, Luis Ángel Paredes Tórtola, Miguel Antonio Silvestre Godoy, Blanca Rosa Jiménez Rivera, Marta Eunice Lucero Sandoval de Paz, Claudia del Pilar Beltrán Bran, Leodegaria Patricia Juárez Gómez y Axel Manuel Quan, contra el Instituto Guatemalteco de Seguridad Social.
