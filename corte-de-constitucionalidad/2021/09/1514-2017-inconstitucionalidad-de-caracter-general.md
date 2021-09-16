@@ -1,0 +1,8 @@
+# Expediente 1514-2017
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Inconstitucionalidad de Carácter General
+- Sentencia de 16 de septiembre de 2021
+- Fuente: Gaceta Jurisprudencial No. 141
+
+SEPTIEMBRE2021 Unidad de Gaceta y Jurisprudencia Corte de Constitucionalidad 11 avenida 9-37 zona 1 Inconstitucionalidad general promovieron: a) Asociación de Mujeres Mayas MajawilQ´ij Nuevo Amanecer, por medio de María Morales Jorge, Representante Legal; b) Coordinadora Nacional de Viudas de Guatemala – CONAVIGUA–, por medio de Rosalina Tuyuc Velásquez, Representante Legal; c) Asociación Proyecto Míriam para la Promoción Intelectual de la Mujer –Proyecto Míriam–, por medio de Angelina Menchú Yax, Representante Legal; d) Asociación de Comadronas y Salud Comunitaria de Totonicapán Kawuq, por medio de María Graciela Velásquez Chuc de Socop, Presidente y Representante Legal; e) Asociación por Nosotras Ixmukané, para el Desarrollo Integral Sostenible de la Mujer del departamento de El Quiché – Ixmucané–, por medio de Gladis Ivonne Morales Láynez de Batz, Presidente de la Junta Directiva y Representante Legal; f) Asociación Política de Mujeres Mayas MolojKino´Jib´alMayibIxoqib´, por medio de Juana Vásquez Arcón, Representante Legal; g) Sebastiana Aquino Mejía; h) Alberta Tista Toj; i) Martina Ramírez Díaz; j) Lesvia Amanda García Ixcot; k) Rosa Florinda García; l) Mirna Magaly Cojoc Morán; m) Anastasia Morales Morales; n) Natalia Salvador Morales; o) Bonifacia García Ramírez; p) Ángela Pérez Mateo, y q) Toribia Alicia López López de López, con el objeto de impugnar los artículos 1, 2 y 3 del Acuerdo Gubernativo 38-2013.
