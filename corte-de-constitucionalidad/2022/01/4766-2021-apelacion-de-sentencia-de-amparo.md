@@ -1,0 +1,8 @@
+# Expediente 4766-2021
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 12 de enero de 2022
+- Fuente: Gaceta Jurisprudencial No. 143
+
+Promovida por Carlos Rolando Sarceño López contra la Sala Quinta de la Corte de Apelaciones de Trabajo y Previsión Social.
