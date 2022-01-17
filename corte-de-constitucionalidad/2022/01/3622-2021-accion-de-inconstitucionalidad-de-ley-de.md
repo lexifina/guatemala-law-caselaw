@@ -1,0 +1,7 @@
+# Expediente 3622-2021
+
+- Tribunal: Corte de Constitucionalidad
+- Sentencia de 17 de enero de 2022
+- Fuente: Gaceta Jurisprudencial No. 143
+
+Acción de inconstitucionalidad de ley de carácter general parcial promovida por Marcio Vinicio Sintuj Rodríguez, objetando los apartados: “Licencia por operación de Empresas de Televisión por cable - Q 50,000.00”, “Licencia para operación de un canal de televisión por cable - Q 25,000.00”, “Licencia para la construcción de antenas para localizadores - Q 100,000.00”, “Licencia para la construcción de antenas para repartidoras de Televisión - Q 200,000.00”, “Licencia para la construcción de casetas para telefonía o televisión - Q 100,000.00”, “Licencia para la instalación de torre para antena de telefonía móvil - Q 500,000.00” y “Licencia por construcción de bases de antena - Q 20,000.00”, contenidos en la tabla denominada “Licencias por Autorización de Telecomunicaciones Previo Requisitos de Ley”, del artículo 1 del Plan de Tasas, Rentas, Frutos, Productos, Multas y Demás Tributos de la Municipalidad de La Blanca, departamento de San Marcos, aprobado en el Punto Quinto del Acta 14-2021, correspondiente a la sesión que celebró el Concejo Municipal de esa localidad, el siete de abril de dos mil veintiuno, publicado en el Diario Oficial el catorce de junio de ese mismo año. El accionante actuó con su propio auxilio y el de los abogados Fausto Josué Juárez Mejía y María Eugenia De la Vega Cruz.
