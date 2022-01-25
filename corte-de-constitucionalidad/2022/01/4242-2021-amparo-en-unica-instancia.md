@@ -1,0 +1,8 @@
+# Expediente 4242-2021
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Sentencia de 25 de enero de 2022
+- Fuente: Gaceta Jurisprudencial No. 143
+
+Amparo en única instancia promovida por la Superintendencia de Administración Tributaria, por medio de su Mandataria Especial Judicial con Representación, Lilian Marleny Herrera González, contra la Corte Suprema de Justicia, Cámara Civil.
