@@ -1,0 +1,7 @@
+# Expediente 3679-2021
+
+- Tribunal: Corte de Constitucionalidad
+- Sentencia de 07 de julio de 2022
+- Fuente: Gaceta Jurisprudencial No. 145
+
+CON LUGAR _____________________________________________________ Inconstitucionalidad general parcial promovida por Lester Manuel Meda Ruano, objetando: a) la literal b. del segundo párrafo del artículo 5, en la parte que establece: “…b. acta de autorización del COCODE o COMITÉ donde se les autoriza la instalación…”; b) la literal a. del tercer párrafo del artículo precitado, en la parte que dispone: “…a. acta de autorización del COCODE o COMITÉ donde se les autoriza la instalación…”; y c) el primer párrafo del artículo 13, el cual preceptúa: “Las empresas que prestan servicios de telecomunicaciones y las empresas que prestan servicios de televisión por cable e internet y enlaces que reporten más de mil usuarios, deben pagar en concepto de tasa administrativa de bienes municipales de uso común o no común para la instalación de infraestructura aérea o subterránea para la transmisión y distribución de los servicios de información y comunicación o cualquier otro medio conocido a las empresas de telecomunicaciones y los que presten servicios de televisión por cable e internet…”; todos del Reglamento General de Autorización y Construcción, Instalación y/o uso de Antenas, Postes, Cableado y Fibra Óptica, para la Comercialización de los Servicios de Telecomunicaciones y Energía Eléctrica Privada, inserto en el punto sexto del Acta número veinte - dos mil veintiuno (20-2021), que JULIO 2022
