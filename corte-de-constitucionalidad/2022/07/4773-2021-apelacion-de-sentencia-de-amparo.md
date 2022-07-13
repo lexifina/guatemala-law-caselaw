@@ -1,0 +1,8 @@
+# Expediente 4773-2021
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 13 de julio de 2022
+- Fuente: Gaceta Jurisprudencial No. 145
+
+SIN LUGAR ___________________________________________________ Promovido por la entidad Grupo Frito Lay y Compañía Limitada, contra la Sala Tercera de la Corte de Apelaciones de Trabajo y Previsión Social, a) sentencia de uno de octubre de dos mil dieciocho, proferida por la Sala cuestionada, que declaró sin lugar el recurso de apelación planteado por Grupo Frito Lay y Compañía Limitada, y confirmó la emitida por el JuzgadoSéptimo de Trabajo y Previsión Social del departamento de Guatemala, que condenó a Sumario 145 julio-septiembre 2022 Unidad de Gaceta y Jurisprudencia la entidad referida al pago de indemnización, aguinaldo, bonificación anual para trabajadores del sector privado y público, bonificación incentivo, vacaciones, daños y perjuicios y costas judiciales por los periodos solicitados en a demanda, dentro del juicio ordinario laboral que María Angélica Calvillo Pérez planteó contra la amparista; y, b) auto de uno de abril de dos mil diecinueve, dictado por la autoridad denunciada, que declaró sin lugar el recurso de ampliación y con lugar parcialmente el recurso de aclaración –interpuestos por la por la parte demandada–, únicamente en cuanto a la parte de la sentencia impugnada que alude a la identificación de la entidad demandada y el número romano uno (I) de la parte resolutiva en cuanto al nombre (sic) correcto de esa entidad, el cual se aclaró y quedó de la manera siguiente “la entidad demandada denominada GRUPO FRITO LAY Y COMPAÑÍA LIMITADA” y, no como erróneamente se consignó en la sentencia objetada.
