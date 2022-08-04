@@ -1,0 +1,8 @@
+# Expediente 72-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 04 de agosto de 2022
+- Fuente: Gaceta Jurisprudencial No. 145
+
+CON LUGAR ___________________________________________________ Promovido por Baudilio De Paz Vásquez contra la Sala Tercera de la Corte de Apelaciones de Trabajo y Previsión Social, a) sentencia de dieciocho de junio de dos mil diecinueve, emitida por la Sala Tercera de la Corte de Apelaciones de Trabajo y Previsión Social autoridad cuestionada-, que declaró con lugar parcialmente el recurso de apelación interpuesto por la parte actora y, como consecuencia modificó parcialmente la sentencia emitida por el Juzgado Quinto de Trabajo y Previsión Social del departamento de Guatemala, únicamente en cuanto al periodo de la relación laboral –dos de mayo de dos mil dieciséis al treinta y uno de enero de dos mil diecisiete– dejando incólume la condena impuesta al ente Corte de Constitucionalidad Unidad de Gaceta y Jurisprudencia demandado en cuanto al pago de pago de vacaciones, aguinaldo y bonificación anual para trabajadores del sector privado y público por el periodo referido y costas judiciales, y la exoneración del pago de indemnización y daños y perjuicios, dentro del juicio ordinario laboral que el ahora postulante promovió en contra del Estado de Guatemala, autoridad nominadora: Ministerio de Comunicaciones, Infraestructura y Vivienda; y b) auto de diez de octubre de dos mil diecinueve, que declaró sin lugar los recursos de ampliación y aclaración interpuesto contra la sentencia descrita en la literal anterior.
