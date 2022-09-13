@@ -1,0 +1,8 @@
+# Expediente 6979-2021
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 13 de septiembre de 2022
+- Fuente: Gaceta Jurisprudencial No. 145
+
+SIN LUGAR ___________________________________________________ Promovido por Baltazar Pu y Pu contra el Juzgado Pluripersonal de Primera Instancia Civil del municipio de Santa María Nebaj, departamento de Quiché, a) resolución de treinta de agosto de dos mil veintiuno, por la que la autoridad denunciada le confirió el plazo de quince días a la parte demandada para que desocupara el bien inmueble objeto de litigio, conforme lo regula el artículo 240 del Código Procesal Civil y Mercantil, bajo apercibimiento de que, en caso de negarse a ello, ordenaría el lanzamiento a su costa, “ya que en la sentencia no se hizo pronunciamiento alguno sobre el plazo”, y b) resolución de veintinueve de septiembre de dos mil veintiuno, por la que la referida autoridad ordenó el lanzamiento de la demandada, de las personas intrusas o simples tenedores del bien inmueble ubicado en “PAMULA (actualmente caserío Chacayá” del Cantón San Pedro, del municipio de Sacapulas, departamento de Quiché, dentro de las medidas y colindancias descritas en la escritura respectiva, y comisionó al Juez de Paz del municipio de Sacapulas, departamento de Quiché, a efecto de que coordinara el día y hora para la práctica de la diligencia, oficiando a la Policía Nacional Civil. Actuaciones contenidas dentro del juicio sumario de interdicto de despojo que Candelario, Rómula, Juana, Pedro y Odilia, todos de apellidos Espinoza Aceytuno, promovieron contra Marta Graciela Aceituno Lancerio.
