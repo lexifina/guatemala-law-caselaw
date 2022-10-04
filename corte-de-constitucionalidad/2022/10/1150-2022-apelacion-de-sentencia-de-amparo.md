@@ -1,0 +1,8 @@
+# Expediente 1150-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 4 de octubre de 2022
+- Fuente: Gaceta Jurisprudencial No. 146
+
+SIN LUGAR ____________________________________________________ Promovida por Herman Eduardo Herbruger Salcedo, Ana Isabel y Herman, ambos de apellidos Herbruger Azpuru, contra la Jueza de Primera Instancia Civil y Económico Coactivo del municipio de Mixco, departamento de Guatemala. i) resolución de veintidós de noviembre de dos mil diecinueve por la que la Jueza de Primera Instancia Civil y Económico Coactivo del municipio de Mixco, departamento de Guatemala -autoridad reprochadarechazó la revocatoria que Herman Eduardo Herbruger Salcedo, Ana Isabel y Herman, ambos de apellidos Herbruger Azpuru -postulantesinterpusieron contra la decisión de dieciséis de octubre de ese mismo año, que no admitió para su trámite el juicio sumario de Sumario 146 octubre-diciembre 2022 Unidad de Gaceta y Jurisprudencia oposición al acuerdo de exclusión de socios que los accionantes promovieron contra Alfredo Herbruger Junior y Compañía, Sociedad de Responsabilidad Limitada, Federico Antonio y Luis Alfonso, ambos de apellidos Herbruger Salcedo, y ii) auto de veintidós de abril de dos mil veintiuno, por el que la autoridad reprochada declaró sin lugar la revocatoria interpuesta contra la decisión de no admitir a trámite la demanda sumaria presentada. Actuaciones contenidas dentro del juicio sumario de oposición a acuerdo de exclusión de socios promovido por los postulantes contra Alfredo Herbruger Junior y Compañía, Sociedad de Responsabilidad Limitada, Federico Antonio y Luis Alfonso, ambos de apellidos, Herbruger Salcedo.
