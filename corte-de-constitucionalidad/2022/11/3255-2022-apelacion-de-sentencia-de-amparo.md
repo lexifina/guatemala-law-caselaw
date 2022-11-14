@@ -1,0 +1,10 @@
+# Expediente 3255-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Sentencia de 14 de noviembre de 2022
+- Fuente: Gaceta Jurisprudencial No. 146
+
+CON LUGAR _____________________________________________________ Promovida por Banco Industrial, Sociedad Anónima, contra la Dirección de Cumplimiento Legal del Ministerio de Ambiente y Recursos Naturales. Pronunciamientos emitidos por la Dirección de Cumplimiento Legal del Ministerio de Ambiente y Recursos Naturales dentro del expediente administrativo 484-2020, identificados como:
+
+i) resolución cero dos – dos mil veintiuno / DCL / LFMR / mrs (022021/DCL/LFMR/mrs) emitida el diecinueve de abril de dos mil veintiuno, en la que se tuvo por evacuada la primera audiencia conferida a Banco Industrial, Sociedad Anónima, dentro del expediente indicado, referente a un incidente por incumplimiento de lo preceptuado en el artículo 8 de la Ley de Protección y Mejoramiento del Medio Ambiente incoado contra tal entidad bancaria, por haber iniciado actividades en el proyecto denominado «AGENCIA BI #402» sin contar previamente con un estudio de evaluación de impacto ambiental debidamente aprobado por el Ministerio relacionado, y ii) resolución cero tres – dos mil veintiuno / DCL / KOCR / mrs (03- 2021/DCL/KOCR/mrs) dictada el veintiséis de agosto de dos mil veintiuno, por la cual, al resolver el incidente mencionado, la autoridad referida impuso multa de cinco mil quetzales (Q 5,000.00) a la entidad bancaria aludida, por incumplir con lo preceptuado en el artículo 8 de la Ley de Protección y Mejoramiento del Medio Ambiente en cuanto a contar con un estudio de evaluación de impacto ambiental debidamente aprobado previo a iniciar con las actividades en el proyecto «AGENCIA BI #402», y fijó el plazo de seis días a partir de la notificación correspondiente para hacer efectivo el pago de dicha sanción, indicando que en caso de incumplimiento se trasladaría el expediente a la Procuraduría Corte de Constitucionalidad Unidad de Gaceta y Jurisprudencia General de la Nación para proceder por la vía del juicio económico coactivo.
