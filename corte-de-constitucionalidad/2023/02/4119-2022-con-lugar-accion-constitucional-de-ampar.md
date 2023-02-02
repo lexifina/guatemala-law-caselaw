@@ -1,0 +1,7 @@
+# Expediente 4119-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Sentencia 02 de febrero de 2023
+- Fuente: Gaceta Jurisprudencial No. 147
+
+CON LUGAR Acción constitucional de amparo promovida por el Sindicato Nacional de Trabajadores y Trabajadoras del Instituto Nacional de Ciencias Forenses de Guatemala, por medio de los integrantes del Comité Ejecutivo, José Orlando Velásquez Fuentes [representante común], Joaquín Adolfo Salazar Cashaj, Stanley Carlos Cacao Coy, Helder Romelio Ajquiy Carrillo, Nelson Geovani Álvarez Tobar, Claudia Mariela Pérez López de Ávila, Edgar Marroquín Orellana, Miguel Galindo Arcón y Ángel Leonidas Salguero y Salguero, contra el Juez “B” del Juzgado Cuarto Pluripersonal de Primera Instancia Penal, Narcoactividad y Delitos contra el Ambiente del departamento de Guatemala. Actos reclamados: I) resolución de cuatro de abril de dos mil veintidós, por la que la autoridad reprochada declaró sin lugar la oposición a la desestimación que presentó el Sindicato Nacional de Trabajadores y Trabajadoras del Instituto Nacional de Ciencias Forenses de Guatemala –ahora postulante– y ordenó el archivo del proceso penal que se instruye contra Fanuel Macbanai García Morales –tercero interesado– por la posible comisión de los delitos de Abuso de autoridad y Peculado por uso; y II) resolución de cuatro de abril de dos mil veintidós, por la que la autoridad reclamada, declaró sin lugar el recurso de reposición instado por el referido solicitante contra el primer acto reclamado.
