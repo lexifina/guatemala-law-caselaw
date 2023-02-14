@@ -1,0 +1,7 @@
+# Expediente 4536-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Sentencia 14 de febrero de 2023
+- Fuente: Gaceta Jurisprudencial No. 147
+
+SIN LUGAR Acción constitucional de amparo promovida por el Estado de Guatemala, a través de la abogada de la Procuraduría General de la Nación, Heidy Andrea Ovalle Argueta, contra la Sala Primera de la Corte de Apelaciones de Trabajo y Previsión Social. Acto reclamado: sentencia de veintisiete de diciembre de dos mil diecinueve, dictada por la Sala cuestionada, por la que confirmó la emitida por el Juzgado Duodécimo de Trabajo y Previsión Social del departamento de Guatemala, en la que declaró con lugar el juicio ordinario laboral promovido por José Pablo De Léon Merida contra el Estado de Guatemala (autoridad nominadora: Ministerio de Comunicaciones, Infraestructura y Vivienda) y, como consecuencia, lo condenó al pago de indemnización, vacaciones, bonificación anual para los trabajadores del sector privado y público y aguinaldo, por los períodos señalados en el fallo, así como al pago de daños y perjuicios, eximiéndolo del pago de costas judiciales. Además, declaró con lugar la excepción privilegiada de pago opuesta por el Estado de Guatemala ante la referida Sala y, como consecuencia, deberá ser descontado del monto total de la liquidación que sea aprobada en la fase ejecutiva del proceso judicial de mérito, lo pagado al trabajador consistente en sesenta y cuatro mil quinientos setenta quetzales con diecinueve centavos (Q.64,570.19).
