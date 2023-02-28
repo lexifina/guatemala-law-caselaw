@@ -1,0 +1,7 @@
+# Expediente 5063-2022, 5395-2022, 5465-2022 y 6350-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Sentencia 28 de febrero de 2023
+- Fuente: Gaceta Jurisprudencial No. 147
+
+SIN LUGAR Acciones de inconstitucionalidad de carácter general promovidas por: A) Asociación Liga ProPatria, por medio del Presidente de la Junta Directiva, José Carlos Pomés Timeus, objetando el artículo 220, literales a), e) y g), y el artículo 222, en las frases: “las tarifas para las organizaciones políticas no podrán ser superiores a la comercial” , “las organizaciones políticas tienen la prohibición de contratar, transmitir, publicar o reproducir propaganda electoral directamente con los medios de comunicación” y “en época no electoral, a requerimiento de las organizaciones políticas que tengan derecho a financiamiento público, el tribunal supremo electoral, contratará con cargo al financiamiento público del partido respectivo, observando los parámetros de distribución fijados en el artículo 21 Bis de la presente ley”, ambos de la Ley Electoral y de Partidos Políticos, Decreto 1-85 de la Asamblea Nacional Constituyente. La postulante actuó con el auxilio de los abogados Darío Otoniel Vásquez Vásquez, María José Morales Guillén y Jorge Javier Barahona Paz; B) Asociación No Lucrativa Con Fines Políticos “Acción 157”, por medio del Presidente de la Junta Directiva y Representante Legal, Acisclo Valladares Molina, contra el artículo 94 Bis de la Ley Electoral y de Partidos Políticos, Decreto 1-85 de la Asamblea Nacional Constituyente.
