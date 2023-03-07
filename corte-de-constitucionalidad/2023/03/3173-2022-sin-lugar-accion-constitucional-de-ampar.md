@@ -1,0 +1,7 @@
+# Expediente 3173-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Sentencia 07 de marzo de 2023
+- Fuente: Gaceta Jurisprudencial No. 147
+
+SIN LUGAR Acción constitucional de amparo promovida por las entidades Agathopois, Sociedad Anónima, por medio de su Administrador Único y Representante Legal, Oscar René Pinzón Palencia; Aion, Sociedad Anónima y Artios, Sociedad Anónima, por medio de su Administrador Único y Representante Legal, Gustavo Arnoldo Pinzón Palencia; Aggelos, Sociedad Anónima, por medio de su Administrador Único y Representante Legal, Mario Roberto Pinzón Palencia; y Novafoam, Sociedad Anónima, por medio de su Gerente General y Representante Legal, Blanca Maribel Calero, contra el Juez “A” del Juzgado Séptimo Pluripersonal de Primera Instancia Penal , Narcoactividad y Delitos contra el Ambiente del departamento de Guatemala. Acto reclamado: resolución de diecisiete de enero de dos mil veintidós, emitida por el Juez “A” del Juzgado Séptimo Pluripersonal de Primera Instancia Penal, Narcoactividad y Delitos contra el Ambiente del departamento de Guatemala, que declaró sin lugar las reposiciones que interpusieron las entidades postulantes y, como consecuencia, confirmó la resolución en la que ese órgano jurisdiccional otorgó y amplió medidas precautorias a favor de las entidades Pitit, Sociedad Anónima, Inversiones Neco, Sociedad Anónima, Nini, Sociedad Anónima, Chepe Esponja, Sociedad Anónima y Coqui, Sociedad Anónima.
