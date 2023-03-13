@@ -1,0 +1,7 @@
+# Expediente 6626-2021
+
+- Tribunal: Corte de Constitucionalidad
+- Sentencia 13 de marzo de 2023
+- Fuente: Gaceta Jurisprudencial No. 147
+
+SIN LUGAR Acción constitucional de amparo promovida por Mario Enrique Ayala Marroquín y Ludwin René Ayala Sánchez , quienes actuaron por medio de su Mandatario General Judicial con Representación, William Joel Ortega Sánchez , contra el Juez Unipersonal del Tribunal de Sentencia Penal, Narcoactividad y Delitos contra el Ambiente del departamento de El Progreso. Actos reclamados: a) la negativa de permitir que los postulantes pudieran ejercer la sustitución procesal de la querellante adhesiva María Luisa Sánchez Rivera al inicio de la audiencia del debate oral y público, negándose a recibir la documentación respectiva; b) la conminatoria dirigida al postulante, Mario Enrique Ayala Marroquín, a su mandatario William Joel Ortega Sánchez, y al abogado director Helmer Ely Villatoro Fernández, a que se retiraran de la sala de audiencias del tribunal, impidiendo su participación en el debate; c) el inicio del debate oral y público sin la presencia de la parte querellante y agraviada, y d) la declaratoria, a petición del abogado defensor, del abandono de la querellante María Luisa Sánchez Rivera por fallecimiento, sin haber aceptado la sustitución procesal, y la declaratoria con lugar de la excepción de prejudicialidad, todo ocurrido dentro del proceso penal tramitado contra Ovidio Sánchez Rivera por el delito de Usurpación agravada.
