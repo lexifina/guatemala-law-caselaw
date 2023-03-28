@@ -1,0 +1,7 @@
+# Expediente 54-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Sentencia 28 de marzo de 2023
+- Fuente: Gaceta Jurisprudencial No. 147
+
+SIN LUGAR Acción constitucional de amparo promovida por el Estado de Guatemala, por medio del Abogado de la Procuraduría General de la Nación, Erick Gabriel Menéndez Avilés, contra la Jueza Cuarta de Primera Instancia Civil del departamento de Guatemala. Acto reclamado: resolución de dieciocho de mayo de dos mil veintiuno, por la que la Jueza Cuarta de Primera Instancia Civil del departamento de Guatemala - autoridad denunciada- declaró sin lugar: i) la excepción de “ineficacia del título en que se funda la ejecución de sentencia por imposibilidad material de ejecutarla por vencimiento del plazo del contrato de fideicomiso” planteada por el Estado de Guatemala -ahora amparista-, y ii) las excepciones de: ii.a) “ineficacia del título por vencimiento del plazo para el cual fue constituido el fideicomiso del fondo vial, por imposibilidad material para la ejecución de la sentencia”, y ii .b) “al valor fijado por el honorable juzgador en concepto de daños y perjuicios y /o intereses moratorios”, presentadas por el Ministerio de Comunicaciones, Infraestructura y Vivienda. Actuaciones que fueron tramitadas en la vía incidental dentro de la ejecución de sentencia nacional que William Haroldo Romero Chojolan, propietario de la empresa mercantil Constructora Romero, promovió contra el postulante y el referido Ministerio.
