@@ -1,0 +1,7 @@
+# Expediente 2268-2022, 2308-2022 y 2380-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Sentencia 29 de marzo de 2023
+- Fuente: Gaceta Jurisprudencial No. 147
+
+SIN LUGAR Acciones constitucionales de amparo en única instancia promovidas, la primera por Lilian Thelma Eugenia Montoya Mendoza, en calidad de abogada defensora de Julio Nery Gómez Cermeño; la segunda por José María Acevedo Rodríguez, en calidad de abogado defensor de Ever Ernesto Ruiz González, quien fue sustituido posteriormente por la también abogada defensora pública Thelma Violeta Reyes Pineda y la tercera por Luis Ernesto Hurtado García, Julio Nery Gómez Cermeño, Auner Natán Rodas Pérez y Jorge Armando Castillo Morataya, quienes nombraron como representante común al primero de los citados, todos contra la Corte Suprema de Justicia, Cámara Penal. Acto reclamado: sentencia de diecisiete de enero de dos mil veintidós , dictada por la autoridad cuestionada, por la que declaró procedente el recurso de casación, por motivo de fondo , que interpuso el Ministerio Público contra el fallo emitido por la Sala Mixta de la Corte de Apelaciones de Escuintla y, como consecuencia, casó dicha sentencia condenando a Luis Ernesto Hurtado García, Ever Ernesto Ruiz González, Julio Nery Gómez Cermeño, Auner Natán Rodas Pérez, Edwin Alberto Ruiz Guardado y Jorge Armando Castillo Morataya, como autores responsables del delito de Comercio, tráfico y almacenamiento ilícito.
