@@ -1,0 +1,12 @@
+# Expediente 6432-2022 y 6436-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Materia: Constitucionalidad
+- Fallo: SIN LUGAR
+- Sentencia 16 de mayo de 2023
+- Fuente: Gaceta Jurisprudencial No. 148
+
+Acciones constitucionales acumuladas de amparo promovidas por Inmobiliaria e Inversiones del Futuro, Sociedad Anónima, por medio de su Gerente General y Representante Legal, Cristino Ramírez Sánchez, contra la Jueza Quinta de Primera Instancia Civil del departamento de Guatemala. Acto reclamado: resolución de ocho de diciembre de dos mil veinte, por la que la Jueza Quinta de Primera Instancia Civil del departamento de Guatemala -autoridad denunciada- declaró: i) sin lugar la revocatoria interpuesta contra la resolución de veinte de febrero de dos mil veinte -que admitió para su trámite el juicio sumario promovido por Carlos Enrique Benjamín Chinchilla Godoy-, y ii) con lugar la revocatoria planteada contra la resolución de nueve de septiembre de ese mismo año ;
+
+consecuentemente, indicó que en la resolución impugnada debía leerse: “II) En los términos relacionados se tiene por AMPLIADA Y MODIFICADA LA DEMANDA, en consecuencia, se emplaza por tres días para hacer valer su derecho de defensa como demandados a Financiera Agromercantil, Sociedad Anónima, Banco Agromercantil de Guatemala, Sociedad Anónima, Oltheca, Sociedad Anónima, la mortual de Graciela Matilde Godoy Cobos de Chinchilla, la mortual de Benjamín Chinchilla Molina, Agropecuaria Bariloche, Sociedad Anónima, Agropecuaria Nuevo San Carlos, Sociedad Anónima, Edwin Leonel Cristales Archila, Agropecuaria Mendoza, Sociedad Anónima , CJC Corporation, Kyoto, Sociedad Anónima, e Inmobiliaria e Inversiones del Futuro, Sociedad Anónima, a quienes se les apercibe de señalar lugar para recibir notificaciones, en caso contrario, se les continuará notificando por los estrados del Juzgado; quedando el resto de la resolución incólume…”; actuación contenida dentro del sumario mercantil que Carlos Enrique Benjamín Chinchilla Godoy -tercero interesadopromovió contra Financiera Agromercantil, Sociedad Anónima, Banco Agromercantil de Guatemala, Sociedad Anónima, Oltheca, Sociedad Anónima, Graciela Matilde Godoy Cobos de Chinchilla, Benjamín Chinchilla Molina, Agropecuaria Bariloche , Sociedad Anónima, Agropecuaria Nuevo San Carlos, Sociedad Anónima, Edwin Leonel Cristales Archila , Agropecuaria Mendoza, Sociedad Anónima, CJC Corporation, Kyoto, Sociedad Anónima e Inmobiliaria e Inversiones del Futuro, Sociedad Anónima, -ahora amparista-.
