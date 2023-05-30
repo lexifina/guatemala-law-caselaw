@@ -1,0 +1,16 @@
+# Expediente 6062-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Inconstitucionalidad de Carácter General
+- Materia: Constitucionalidad
+- Fallo: PARCIALMENTE CON LUGAR
+- Sentencia 30 de mayo de 2023
+- Fuente: Gaceta Jurisprudencial No. 148
+
+Acción de inconstitucionalidad de ley de carácter general parcial, promovida por Jorge Humberto Vega de León , Roberto Jiménez Menéndez, Edwin López Pérez, Israel Isaú Morales Auceda, Aníbal Estrada Ruiz, César Amílcar Gutiérrez Lemus, Jaime Vásquez Bonilla y Juan Muyuc Muyuc, contra: i) las frases "…que tiene como objeto la creación, implementación y ejecución de…" "…y de desarrollo integral en beneficio del Estado de Guatemala, con la participación de personal de tropa que prestó servicio militar durante el conflicto armado interno…”, contenida en el artículo 1; ii) la literal e) "De Desarrollo integral, en beneficio del Estado de Guatemala”, del artículo 2; iii) la frase de la literal a), "El Ministerio de la Defensa Nacional; será responsable de la elaboración de los listados de beneficiarios del programa, …", y la literal b) (en su totalidad) del artículo 3; iv) el enunciado "Para optar al ‘Programa de Desarrollo Integral’, el beneficiario deberá presentar los documentos siguientes :…”, las literales a) y
+
+c) y, el segundo párrafo contenido en la literal d) "El Ministerio de Desarrollo Social previo a aceptar al solicitante en el ‘Programa de Desarrollo Integral’, podrá en los casos que considere, requerir la información complementaria y de apoyo al Ministerio de la Defensa Nacional, quien a través de las dependencias correspondientes informará lo consecuente. El Ministerio de Desarrollo Social, a partir del día siguiente de la vigencia del Reglamento de la presente Ley, contará con el perentorio plazo de sesenta (60) días hábiles para recibir las solicitudes de los interesados. Concluido dicho plazo, se tendrán treinta (30) días hábiles para publicar por los medios idóneos los beneficiarios aceptados. Una vez concluido el programa se deberá contar con un registro de los pagos efectuados y los beneficiarios.”, del artículo 5; v) el primer párrafo: "Los beneficiarios de la presente Ley, para tener derecho al beneficio que se pretende, deberán durante los años que dure el ‘Programa de Desarrollo Integral’, involucrarse de manera activa en los proyectos.”, contenido en el artículo 6; vi) el primer párrafo "El presente Programa consiste en la erogación de treinta y seis mil quetzales (Q36,000.00) para cada beneficiario, el cual se ejecutará en un periodo de tres (3) años con asignación mensual de un mil quetzales (Q1,000.00), por la participación activa en el ‘Programa de Desarrollo Integral’, según los criterio contenidos en el respectivo reglamento”. Y el segundo párrafo :
+
+"Este aporte queda exento de toda clase de impuestos y contribuciones, pudiendo ser transmitido por sucesión única y exclusivamente al cónyuge del exmilitar que en vida haya sido inscrito en el presente Programa ", contenido en el artículo 7; vii) el artículo 8; viii) el artículo 10; ix) el artículo 11; todos contenidos en el Decreto
+
+51-2022 del Congreso de la República de Guatemala, Ley Temporal de Desarrollo Integral, publicada en el Diario de Centro América el veinticuatro de octubre de dos mil veintidós
