@@ -1,0 +1,9 @@
+# Expediente 4752-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: CON LUGAR
+- Sentencia 20 de junio de 2023
+- Fuente: Gaceta Jurisprudencial No. 148
+
+Acción constitucional de amparo en única instancia promovida por City Petén, Sociedad de Responsabilidad L0imitada, por medio de su Mandataria Judicial con Representación, Evelyn Vanessa Rodas Molina, contra la Corte Suprema de Justicia, Cámara Civil. Acto reclamado: auto dictado por la Corte Suprema de Justicia, Cámara Civil el trece de junio de dos mil veintidós, mediante el cual declaró sin lugar el recurso de reposición interpuesto por City Petén, Sociedad de Responsabilidad Limitada contra el pronunciamiento de dieciocho de abril del referido año, en el que la citada autoridad rechazó liminarmente el recurso de casación que instó la referida entidad contra la sentencia dictada por la Sala Quinta del Tribunal de lo Contencioso Administrativo, dentro del proceso de esa naturaleza que promovió contra el Ministerio de Energía y Minas.
