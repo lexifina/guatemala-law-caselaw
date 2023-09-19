@@ -1,0 +1,9 @@
+# Expediente 2056-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 19 de septiembre de 2023
+- Fuente: Gaceta Jurisprudencial No. 149
+
+Acción constitucional de amparo promovida por Fontana de Trevi, Sociedad Anónima, por medio del Administrador Único y Representante Legal, Enrico Bianchi Paoletti, contra la Jueza “B” del Juzgado Duodécimo Pluripersonal de Primera Instancia Penal, Narcoactividad, Especializado en Delitos contra el Ambiente y Patrimonio Cultural de Guatemala. Acto reclamado: auto de veintitrés de enero de dos mil veintitrés, por el que la Jueza “B” del Juzgado Duodécimo Pluripersonal de Primera Instancia Penal, Narcoactividad, Especializado en Delitos contra el Ambiente y Patrimonio Cultural de Guatemala, declaró sin lugar el recurso de reposición interpuesto por Fontana de Trevi , Sociedad Anónima, contra la resolución que, al resolver respecto de la solicitud que formuló para que se señalara “audiencia de avances de la investigación y procedencia de medidas cautelares”, le requirió acreditar haber cumplido del procedimiento establecido en el artículo 108 del Código Procesal Penal y, en cuanto a la solicitud de audiencia para decretar medidas cautelares, le señaló que debía estarse a lo resuelto con anterioridad [en audiencia celebrada el veintitrés de noviembre de dos mil veintidós], en el sentido de que, por la etapa en que se encontraba el proceso, era prematuro decretarlas. Actuaciones contenidas dentro del proceso penal promovido contra Luis Alberto Mérida Pérez, Pablo Adolfo Leal Oliva e Inversiones y Negocios Compostela, Sociedad Anónima, por la posible comisión de los delitos de Falsedad ideológica, Equiparación de documentos, Casos especiales de estafa, Colusión y Uso de documentos falsificados.
