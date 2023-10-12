@@ -1,0 +1,9 @@
+# Expediente 798-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Inconstitucionalidad de Carácter General
+- Fallo: SIN LUGAR
+- Sentencia 12 de octubre de 2023
+- Fuente: Gaceta Jurisprudencial No. 150
+
+Acción de inconstitucionalidad en caso concreto promovida por Distribuidora de Electricidad de Oriente, Sociedad Anónima, por medio de su Mandatario Especial Judicial y Administrativo con Representación, Rafael Briz Méndez , contra la abreviatura “CENS” y la frase “es diez veces” contenidas en el artículo 58 de las Normas Técnicas del Servicio de Distribución, emitidas por la Comisión Nacional de Energía Eléctrica en resolución identificada como CNEE - cero nueve - noventa y nueve (CNEE-09-99), de siete de abril de mil novecientos noventa y nueve.
