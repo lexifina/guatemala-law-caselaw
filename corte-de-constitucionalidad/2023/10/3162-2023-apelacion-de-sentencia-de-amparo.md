@@ -1,0 +1,9 @@
+# Expediente 3162-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 12 de octubre de 2023
+- Fuente: Gaceta Jurisprudencial No. 150
+
+Acción constitucional de amparo promovida por la Municipalidad de Quetzaltenango del departamento de Quetzaltenango, por medio de su Mandatario Judicial con Representación, Eduardo José Castillo, contra el Juez de Primera Instancia Civil del departamento de Quetzaltenango. Acto reclamado: el auto de veinte de septiembre de dos mil veintidós, por el que el Juez de Primera Instancia Civil del departamento de Quetzaltenango –autoridad denunciada–, declaró sin lugar la revocatoria planteada por la Municipalidad de Quetzaltenango del departamento de Quetzaltenango –amparista– contra la resolución de uno de septiembre de ese mismo año, en la que se ordenó al Concejo Municipal de Quetzaltenango del departamento de Quetzaltenango: i) incluir en su presupuesto de ingresos y egresos correspondiente al período fiscal inmediato siguiente el pago de la cantidad declarada en el juicio subyacente, debiendo constar tal monto en el Plan Operativo Anual, Plan Estratégico Institucional y el Plan Operativo Multianual, y ii) informar en un plazo no mayor a diez días, de conformidad con el artículo 49 de la Ley del Organismo Judicial, sobre las acciones realizadas para presupuestar la deuda declarada dentro del juicio sub litis y el plan financiero para incluir en el presupuesto anual y en el plan operativo anual, el rubro pecuniario para el pago del monto relacionado, caso contrario se certificaría lo conducente a donde correspondiera para lo que hubiera lugar. Esas actuaciones están contenidas en el juicio ejecutivo que el Instituto Nacional de Electrificación promovió contra la Empresa Eléctrica Municipal de Quetzaltenango del departamento de Quetzaltenango.
