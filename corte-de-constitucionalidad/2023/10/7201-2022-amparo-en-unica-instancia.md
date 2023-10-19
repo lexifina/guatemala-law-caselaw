@@ -1,0 +1,9 @@
+# Expediente 7201-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: SIN LUGAR
+- Sentencia 19 de octubre de 2023
+- Fuente: Gaceta Jurisprudencial No. 150
+
+Acción constitucional de amparo en única instancia promovida por Interservicios, Sociedad Anónima, a través de su Administrador Único y Representante Legal, Donny Estuardo Guevara Manzo, contra la Corte Suprema de Justicia, Cámara Civil. Acto reclamado: sentencia dictada por la Corte Suprema de Justicia, Cámara Civil el veintitrés de agosto de dos mil veintidós, mediante la cual desestimó el recurso de casación interpuesto por Interservicios, Sociedad Anónima contra el fallo dictado por la Sala Tercera del Tribunal de lo Contencioso Administrativo, dentro del proceso de esa naturaleza que promovió contra la Superintendencia de Administración Tributaria.
