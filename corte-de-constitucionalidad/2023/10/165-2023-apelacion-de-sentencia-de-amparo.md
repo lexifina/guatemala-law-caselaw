@@ -1,0 +1,9 @@
+# Expediente 165-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 26 de octubre de 2023
+- Fuente: Gaceta Jurisprudencial No. 150
+
+Acción constitucional de amparo promovida por el Estado de Guatemala, por medio de la Procuraduría General de la Nación, que delego su representación en la Abogada María Elena Córdova Flores, contra la Sala Quinta de la Corte de Apelaciones de Trabajo y Previsión Social. Acto reclamado: resolución de cinco de febrero de dos mil diecinueve, dictada por la Sala cuestionada, que confirmó la emitida por el Juzgado Noveno de Trabajo y Previsión Social del departamento de Guatemala, que declaró con lugar parcialmente la demanda ordinaria laboral que María Elizabeth Chavez Méndez promovió en contra del Estado de Guatemala, entidad nominadora: Ministerio de Cultura y Deportes y como consecuencia declaró la naturaleza continua e ininterrumpida de la relación de trabajo entre las partes, declarando la nulidad de pleno derecho de la sujeción simulada del contrato de trabajo a plazo fijo y absolvió a la parte demanda al pago de daños y perjuicios y costas judiciales. Asimismo, declaró con lugar parcialmente la excepción perentoria de falta de cumplimiento de la condición a que está sujeto el derecho que se pretende hacer valer y sin lugar parcialmente la demanda promovida por María Elizabeth Chavez Méndez en contra del Estado de Guatemala, entidad nominadora el Ministerio de Cultura y Deportes, declarando improcedente la existencia de la relación laboral a partir del trece de enero del año dos mil nueve, e improcedente ordenar al Estado de Guatemala, entidad nominadora Ministerio de Cultura y Deportes, ajustar a dicha realidad el vínculo contractual y demás derechos derivados de mismo a favor de la trabajadora.
