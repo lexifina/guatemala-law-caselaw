@@ -1,0 +1,9 @@
+# Expediente 4865-2022
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: SIN LUGAR
+- Sentencia 14 de diciembre de 2023
+- Fuente: Gaceta Jurisprudencial No. 150
+
+Acción constitucional de amparo en única instancia promovidas por a) Roberto Eduardo Tejada Guillén; b) Víctor Manuel Rodríguez Arita; y c) Wilmer Estuardo Barrientos Zacarías, Edvin Rafael Castañeda Asig, Mario Enrique Marroquín Salguero, Jorge Humberto Castañeda Asij, Eddy Rolando, Edy Estuardo y Ángel Ariel, todos de apellidos Chinchilla Mayorga, Marco Tulio Jo Chub, Ángel Josué Solís Castro, Wender Estuardo García Maldonado, Sergio Leonel Gunera Zaldívar, José Herlindo Canahui Hernández, Edy Troches Saldivar, Kevin Alexander González Montufar, Elvín Gustavo Ramírez Pineda, Elix Randolfo Reyes Pérez y Elder Omar Zaldívar Hernández, contra la Corte Suprema de Justicia, Cámara Penal. Acto reclamado: sentencia de veintiocho de marzo de dos mil veintidós, dictada por la autoridad cuestionada, que declaró improcedentes los recursos de casación por motivo de fondo interpuestos por los amparistas y procedente el recurso de casación por motivo de fondo instado por el Ministerio Público y, como consecuencia, casó el fallo recurrido y condenó a Wender Estuardo García Maldonado, Sergio Leonel Gunera Zaldívar, Roberto Eduardo Tejada Guillén y Víctor Manuel Rodríguez Arita por el delito de Lavado de dinero u otros activos; asimismo, especificó la forma en que debían computarse las penas impuestas, señalando que la pena total de prisión de Wender Estuardo García Maldonado ascendía a catorce años inconmutables; la pena total de prisión de Wilmer Estuardo Barrientos Zacarías ascendía a ocho años inconmutables y que la pena total de prisión de Edvin Rafael Castañeda Asig ascendía a ocho años inconmutables; dentro del proceso penal tramitado contra los postulantes por diversos delitos.
