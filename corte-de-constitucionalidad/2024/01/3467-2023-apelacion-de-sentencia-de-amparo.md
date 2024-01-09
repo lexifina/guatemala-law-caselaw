@@ -1,0 +1,9 @@
+# Expediente 3467-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 09 de enero de 2024
+- Fuente: Gaceta Jurisprudencial No. 151
+
+Acción constitucional de amparo promovida por Luis Alberto Villagrán Ramírez contra el Juez de Primera Instancia Civil y Económico Coactivo del departamento de Suchitepéquez. Actos reclamados: i) sentencia de trece de julio de dos mil veintiuno, emitida por el Juez de Primera Instancia Civil y Económico Coactivo del departamento de Suchitepéquez –autoridad reclamada–, mediante la cual, entre otros aspectos, declaró sin lugar la excepción perentoria de “falta de capacidad pasiva por parte de la demandada” y, consecuentemente, acogió la demanda sumaria subyacente, indicando que: “…IV) Se ordena a la demandada que a su costa, restituya el lindero donde originalmente se encontraba que es contiguo al mojón del colindante norte; V) Se ordena a la demandada que a su costa proceda a la destrucción o demolición de la obra construida que se encuentra en parte de la Servidumbre Continua y Aparente de Paso; VI) Se ordena a la demanda (sic) dejar expedita la servidumbre continua y aparente de paso, así como alinear su mojón o lindero a la de los predios vecinos contiguo al rumbo norte…”, y ii ) resolución de uno de diciembre de ese mismo año, por la que la citada autoridad judicial indicó que, en virtud de que la demandada no cumplió con lo ordenado en la sentencia descrita en la literal anterior, se le facultaba para que la demandante pudiera ejecutar, a su costa, lo dispuesto en dicho fallo, para lo cual señaló audiencia de veintitrés de febrero de dos mil veintidós. Actuaciones contenidas dentro del juicio sumario de interdicto de apeo o deslinde que Dolores Quiché Tzina de Ixcactup promovió contra Glendy Marisol Villagrán Alvarado .
