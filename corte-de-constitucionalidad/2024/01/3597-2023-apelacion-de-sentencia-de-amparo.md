@@ -1,0 +1,9 @@
+# Expediente 3597-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 10 de enero de 2024
+- Fuente: Gaceta Jurisprudencial No. 151
+
+Acción constitucional de amparo promovida por María Everilda Rivera Orozco contra el Juez “B” del Juzgado Séptimo Pluripersonal de Trabajo y Previsión Social del departamento de Guatemala. Actos reclamados: dos resoluciones de diez de junio de dos mil veintidós emitidas por la autoridad cuestionada que declararon: a) la “enmienda parcial del procedimiento”, específicamente de los numerales romanos V) y VI) de la decisión de uno de marzo de dos mil veintidós dentro del juicio laboral de reinstalación planteado por María Everilda Rivera Orozco (amparista) contra la entidad Banco de Antigua, Sociedad Anónima y, como consecuencia, dejó incólume todos los efectos jurídicos de la decisión de nueve de octubre de dos mil diecinueve mediante la cual ordenó a la postulante a presentarse al juzgado de la materia en un plazo de veinticuatro horas de haber sido notificada, para hacer efectiva la reinstalación, bajo apercibimiento que en caso de incumplimiento se procedería a la suspensión de los salarios dejados de percibir y demás prestaciones laborales y por lo tanto hizo efectivo dicho apercibimiento en esa decisión; b) la inmediata reinstalación de la ahora postulante de acuerdo a los apercibimientos decretados en auto de nueve de octubre de dos mil diecinueve, pero al haberse hecho efectivo el apercibimiento relacionado en la literal anterior, ordenó el pago de los salarios y prestaciones laborales desde el momento de su despido hasta el tres de diciembre de dos mil diecinueve y a partir del seis de junio de dos mil veintidós -día que se apersonó al juzgado para coordinar su reinstalación- hasta su efectiva reincorporación, en la secuela del juicio laboral identificado en el inciso anterior.
