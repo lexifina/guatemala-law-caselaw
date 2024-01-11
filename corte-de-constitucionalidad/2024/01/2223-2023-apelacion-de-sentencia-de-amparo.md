@@ -1,0 +1,9 @@
+# Expediente 2223-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 11 de enero de 2024
+- Fuente: Gaceta Jurisprudencial No. 151
+
+Acción constitucional de amparo promovida por Magdiela Eunice Rodas Contreras, Nelson Yovani Siliezar Gaitán , Leonel Enrique Estrada Gutiérrez, Aroldo Carrillo Estrada y Yovanny Maximiliano Escobar Oliva, en quien se unificó personería, contra el Gerente del Instituto Guatemalteco de Seguridad Social. Acto reclamado: “… la AMENAZA CIERTA Y DETERMINADA, que la autoridad impugnada nos provoca a YOVANNI (sic) MAXIMILIANO ESCOBAR OLIVA, MAGDIELA EUNICE RODAS CONTRERAS, NELSON YOVANY SILIEZAR GAITÁN Y LEONEL ENRIQUE ESTRADA GUTIÉRREZ, como afiliados del Instituto Guatemalteco de Seguridad Social, al ordenar que nuestro tratamiento de Hemodiálisis Ambulatoria Crónica, nos sea proporcionado por el Centro de Hemodiálisis Crónica Ambulatoria administrado por la entidad CLÍNICA MEDICA RENAL EMANUEL, SOCIEDAD ANÓNIMA (…) y en el caso del señor AROLDO CARRILLO ESTRADA, quien actualmente se encuentra recibiendo su tratamiento en NIPRO MEDICAL CORPORATION, SUCURSAL ESCUINTLA, ubicado en el Municipio de Escuintla, departamento de Escuintla, para que no sea trasladado a ningún otro centro de hemodiálisis, y continúe con su tratamiento actual. Además de tener conocimiento del traslado masivo de pacientes con enfermedad renal crónica , de las unidades que actualmente les prestaban el servicio de hemodiálisis hacia Centros de Hemodiálisis administrados por la entidad SUGERENCIAS MEDICAS, SOCIEDAD ANONIMA, de nombre comercial SUMEDICA y la entidad CLINICA MEDICA RENAL EMANUEL, SOCIEDAD ANONIMA, EN EL MUNICIPIO DE SIQUINALA, DEPARTAMENTO DE ESCUINTLA Y DE LOS MUNICIPIOS DE GUATEMALA, MIXCO Y VILLANUEVA, DEL DEPARTAMENTO DE GUATEMALA, y de los efectos negativos y daños irreversibles que han sufrido varios compañeros e incluso fallecer…”.
