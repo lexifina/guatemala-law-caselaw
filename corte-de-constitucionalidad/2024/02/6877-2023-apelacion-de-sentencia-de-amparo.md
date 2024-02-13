@@ -1,0 +1,11 @@
+# Expediente 6877-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 13 de febrero de 2024
+- Fuente: Gaceta Jurisprudencial No. 151
+
+Acción constitucional de amparo promovida por Gianpaulo Dragotta Silva, en calidad de Administrador y Representante de la Mortual del causante Adriano Dragotta Prado, contra Instalaciones Electromecánicas de Guatemala, Sociedad Anónima. Actos reclamados: i) “La negativa hecha en reiteradas ocasiones de PONER A LA VISTA LOS LIBROS DE ASAMBLEAS DE ACCIONISTAS Y DE ASAMBLEAS DEL ÓRGANO DE ADMINISTRACIÓN de la entidad Instalaciones Electromecánicas De Guatemala, Sociedad Anónima”; ii) “El no enviar convocatoria escrita a mi persona como representante de la mortual del Accionista Señor Adriano Dragotta Prado, cuyo porcentaje accionario es del treinta y tres por ciento”; iii) “La negativa hecha en reiteradas ocasiones de PONER A LA VISTA LOS LIBROS DE CONTABILIDAD de la entidad Instalaciones Electromecánicas de Guatemala, Sociedad Anónima”; iv) “La Asamblea General Ordinaria de Accionistas de la entidad Instalaciones Electromecánicas de Guatemala, Sociedad Anónima de fecha veintiocho de abril de dos mil veintidós, autorizada por el Notario Rudy Leonel Gramajo España, en esta ciudad el día veintiocho de abril del dos mil veintidós. En la cual se hizo constar nombramiento de la señora María Cristina Dragotta Prado y desconozco otros datos y demás contenido”;
+
+v) “La Asamblea General Extraordinaria de Accionistas de la entidad INSTALACIONES ELECTROMECÁNICAS DE GUATEMALA, SOCIEDAD ANÓNIMA de fecha veintitrés de junio del año dos mil veintidós. Dicha asamblea fue celebrada por el notario EVELIN CONSUELO FUENTES, en la ciudad de Guatemala, Guatemala, en la cual se acordó modificación de la escritura constitutiva de la sociedad”, y vi) “La Asamblea General Extraordinaria de Accionistas de la Entidad INSTALACIONES ELECTROMECÁNICAS DE GUATEMALA, SOCIEDAD ANÓNIMA, celebrada en esta ciudad el veintinueve de julio de dos mil veintidós (29/07/2022) por el notario MARVIN FRANCISCO VILLAGRAN DEL CID, en la cual se acordó modificación de la escritura constitutiva de la sociedad, y varios puntos más”.
