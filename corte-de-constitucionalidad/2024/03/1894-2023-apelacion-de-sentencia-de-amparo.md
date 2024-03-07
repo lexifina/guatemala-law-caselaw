@@ -1,0 +1,11 @@
+# Expediente 1894-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 07 de marzo de 2024
+- Fuente: Gaceta Jurisprudencial No. 151
+
+Acción constitucional de amparo promovida por la entidad Desarrolladora de Tierras, Sociedad Anónima, por medio de su Mandatario Especial Judicial con Representación, abogado Marvin Gabriel Chávez Pérez, contra el Juzgado Sexto Pluripersonal de Trabajo y Previsión Social del departamento de Guatemala. Acto reclamado: auto de once de abril de dos mil veintidós, por el que el Juzgado Sexto Pluripersonal de Trabajo y Previsión Social del departamento de Guatemala, declaró sin lugar los recursos de revocatoria que Desarrolladora de Tierras, Sociedad Anónima –postulante– y Proyectos Terrestres, Sociedad Anónima, interpusieron contra las siguientes resoluciones: i) la dictada por el Juzgado Pluripersonal de Trabajo y Previsión Social para la Admisión de Demandas, el treinta de diciembre de dos mil veintiuno, en la que admitió a trámite la demanda, designó al Juzgado que conocería en definitiva del proceso, señaló fecha y hora para la celebración de la audiencia, tuvo por ofrecidos los medios de prueba individualizados y decretó el embargo precautorio de las cuentas de depósitos monetarios que poseen los demandados en el sistema bancario nacional; ii) la emitida por el Juzgado Sexto Pluripersonal de Trabajo y Previsión Social del departamento de Guatemala, el veintiocho de enero de dos mil veintidós, por medio de la cual dejó sin efecto las primeras cédulas de notificación practicadas a las demandadas y agregó a sus antecedentes los oficios provenientes del Banco de América Central, Sociedad Anónima, y del Banco G & T Continental, Sociedad Anónima; y iii) la proferida por el Juzgado mencionado en el numeral anterior , el tres de marzo de dos mil veintidós, por la cual reprogramó la audiencia señalada dentro del juicio laboral ;
+
+actuaciones que constan dentro del juicio ordinario laboral de cobro de indemnización y prestaciones laborales que Carol Odette Echeverría Cabrera de Reyes promovió contra las entidades mencionadas, DT Holdings Inc. y Jorge Alberto Francisco Hernández Ortiz.
