@@ -1,0 +1,9 @@
+# Expediente 5807-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 27 de marzo de 2024
+- Fuente: Gaceta Jurisprudencial No. 151
+
+Acción constitucional de amparo promovida por Desarrolladora de Inversiones Agropecuarias, Sociedad Anónima , por medio de su Administrador Único y Representante Legal, Eddy Roberto Enríquez Larios, contra la Jueza Octava de Primera Instancia Civil del departamento de Guatemala. Actos reclamados: a. resolución de veintidós de noviembre de dos mil veintidós, por la cual, la Jueza Octava de Primera Instancia Civil del departamento de Guatemala –autoridad denunciada–, resolvió “no ha lugar”, por inidóneo, el recurso de revocatoria instado contra la admisión a trámite de la ejecución en vía de apremio que Banco de Desarrollo Rural, Sociedad Anónima, promovió contra Desarrolladora de Inversiones Agropecuarias, Sociedad Anónima –postulante–; b. resolución de trece de enero de dos mil veintitrés, por la cual, la autoridad reprochada resolvió “no ha lugar” la petición formulada por la amparista relacionada a que se tuviera por modificado el escrito por medio del cual se opuso a la demanda instada en su contra, mediante las excepciones de “ineficacia de título” y pago total; c. resolución de dieciséis de enero de dos mil veintitrés, por la cual, la autoridad increpada declaró sin lugar el recurso de revocatoria que la postulante interpuso contra el numeral IV del decreto de veintitrés de noviembre de dos mil veintidós, por el que, se rechazó la excepción de “ineficacia de título” opuesta en el juicio de mérito y d. numeral IV de la resolución de diecisiete de enero de dos mil veintitrés, por el cual, la jueza cuestionada abrió a prueba, por el plazo de ocho días, el incidente de excepción de pago.
