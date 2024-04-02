@@ -1,0 +1,9 @@
+# Expediente 6892-2023, 6918-2023, 6919-2023, 6981-2023 y 7035-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: SIN LUGAR
+- Sentencia 02 de abril de 2024
+- Fuente: Gaceta Jurisprudencial No. 152
+
+Acciones constitucionales acumuladas de amparo en única instancia promovidas por Mynor Custodio Franco Flores, en lo personal y en calidad de Magistrado Titular del Tribunal Supremo Electoral; y por Ranulfo Rafael Rojas Cetina, Gabriel Vladimir Aguilera Bolaños e Irma Elizabeth Palencia Orellana, en calidad de Magistrados Titulares del Tribunal Supremo Electoral, contra la Corte Suprema de Justicia. Actos reclamados: a) primer acto reclamado: la “Inobservancia de la Corte Suprema de Justicia de que el juez de paz que le remitió el antejuicio instado en [su] contra no tenía competencia para resolver como lo hizo, pues el escrito no iba dirigido a su judicatura” (acto señalado como agraviante únicamente por la amparista Irma Elizabeth Palencia Orellana ); b) segundo acto reclamado: resolución de siete de noviembre de dos mil veintitrés, por la que la Corte Suprema de Justicia admitió para su trámite y ordenó remitir al Congreso de la República las diligencias de antejuicio promovidas por el Ministerio Público contra los amparistas, en su calidad de magistrados titulares del Tribunal Supremo Electoral; c) tercer acto reclamado: la manera en la que se integró el pleno de magistrados para la sesión extraordinaria en la que fue emitido el segundo acto reclamado (acto señalado como lesivo únicamente por Mynor Custodio Franco Flores e Irma Elizabeth Palencia Orellana); y d) cuarto acto reclamado: ausencia de comunicación de las excusas presentadas por los magistrados que decidieron apartarse de conocer del antejuicio promovido en su contra (acto señalado como agraviante únicamente por Irma Elizabeth Palencia Orellana).
