@@ -1,0 +1,9 @@
+# Expediente 7308-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 09 de mayo de 2024
+- Fuente: Gaceta Jurisprudencial No. 152
+
+Acción constitucional de amparo promovida por el Estado de Guatemala, por medio del delegado de la Procuraduría General de la Nación, abogado Julio René Ordóñez Juárez, contra el Juez Sexto Pluripersonal de Primera Instancia Civil del departamento de Guatemala. Actos reclamados: i) auto de dieciséis de mayo de dos mil veintitrés, por el que el Juzgado Sexto Pluripersonal de Primera Instancia Civil del departamento de Guatemala –autoridad denunciada– declaró sin lugar la excepción de: "…imposibilidad de ejecutar los obligaciones contenidas en la sentencia de fecha ocho de julio de dos mil diecinueve, dictada por el Juzgado Sexto de Primera Instancia Civil del departamento de Guatemala, en virtud que la inclusión de las obligaciones en el Presupuesto General de Ingresos y Egresos del Estado de Guatemala año dos mil veintidós, es materialmente imposible, en virtud que el mismo ya fue aprobado, planteada por la porte demandada Estado de Guatemala por medio de la Procuraduría General de la Nación..."; y ii) auto de veintidós de mayo de ese mismo año, por la que la referida autoridad judicial indicó: "…de oficio, se aclara el auto de fecha dieciséis de mayo del año dos mil veintitrés, que declaró sin lugar la excepción planteada por el demandado Estado de Guatemala, por medio de la Procuraduría General de la Nación , en su parte considerativa, en la que se indicó que en sentencia se le ordenó al Estado de Guatemala el pago de once millones de quetzales, cuando la suma es de seis millones de quetzales, en concepto de daños morales y cinco millones un mil quetzales, por los perjuicios ocasionados, hacen el total reclamado de once millones un mil quetzales conforme la sentencia descrita en dicho auto y las actuaciones…”.
