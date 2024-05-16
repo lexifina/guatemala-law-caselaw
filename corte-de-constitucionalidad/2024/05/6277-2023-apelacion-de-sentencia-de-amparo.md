@@ -1,0 +1,9 @@
+# Expediente 6277-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 16 de mayo de 2024
+- Fuente: Gaceta Jurisprudencial No. 152
+
+Acción constitucional de amparo promovida por Zona Fértil, Sociedad Anónima, por medio de su gerente general y representante legal, Alberto David Cohen Mory, contra la Superintendencia de Administración Tributaria. Acto reclamado: la entidad accionante expresamente señaló “la omisión de la Superintendencia de Administración Tributaria -SAT-, de trasladar al Banco de Guatemala, la resolución número R-TRI-TAT-794-2022, de fecha diecisiete (17) de noviembre del año dos mil veintidós (2022), mediante la cual se desvaneció parcialmente el ajuste a la solicitud de devolución de crédito fiscal por operaciones de exportación, del período comprendido de abril a junio del año dos mil dieciocho (2018), la cual fue corregida de oficio por el Tribunal Administrativo Tributario y Aduanero (TRIBUTA) de la Superintendencia de Administración Tributaria SAT, mediante la resolución identificada con el número R-TRI-TAT-006- 2023, de fecha veinte (20) de enero del año dos mil veintitrés (2023), para que sean acreditados en la cuenta bancaria de mi representada, los fondos autorizados en concepto de devolución de crédito fiscal, correspondiente a los ajustes desvanecidos en dicha resolución, la cual fue dictada dentro del expediente SAT número 2018-22-01-45-0002268. En virtud que mi representada con fecha veinticinco (25) de abril del año dos mil veintitrés (2023), presentó memorial a SAT solicitando se trasladen ambas resoluciones al Banco de Guatemala, para que sea acreditado en la cuenta bancaria de mi representada, los fondos autorizados en concepto de devolución de crédito fiscal, correspondiente a los ajustes desvanecidos”.
