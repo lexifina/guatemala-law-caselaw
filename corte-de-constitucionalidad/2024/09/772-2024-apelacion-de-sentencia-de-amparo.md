@@ -1,0 +1,9 @@
+# Expediente 772-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 12 de septiembre de 2024
+- Fuente: Gaceta Jurisprudencial No. 153
+
+Acción constitucional de amparo promovida por Valerio Alexander Tizol López, en nombre propio y en calidad de representante y miembro de la planilla “Movimiento Activo Sindical (M.A.S.)” para ocupar los cargos del Comité Ejecutivo y Consejo Consultivo del Sindicato de Trabajadores Municipales y Empresa Eléctrica Municipal de Quetzaltenango, contra el Juzgado Pluripersonal de Trabajo y Previsión Social y de lo Económico Coactivo del departamento de Quetzaltenango. Acto reclamado: resolución de cinco de diciembre de dos mil veintidós, emitida por el Juzgado cuestionado, que rechazó el recurso de revocatoria interpuesto contra la decisión que respecto del “incidente de revocatoria y levantamiento de providencias cautelares de urgencia” refirió: “estese a lo resuelto con esta misma fecha” (es decir, a la resolución de uno de diciembre de dos mil veintidós, que rechazó para su trámite la nulidad por infracción de ley y el incidente de cuestión previa como punto de derecho, al considerar el juzgado citado, entre otros motivos, que el ahora postulante no acreditó la calidad con la que adujo actuar ), dentro del juicio ordinario laboral de “nulidad de los resultados obtenidos en la segunda vuelta del proceso electoral [de sindicato] efectuado el veintidós de noviembre de dos mil veintidós” que promovió Julio César Aguilar Gutiérrez y Reina Nohemí Az Vicente, quienes indicaron que actuaban en calidad de trabajadores municipales afiliados y activos del Sindicato de Trabajadores Municipales y de la Empresa Eléctrica de Quetzaltenango contra el Presidente de la Junta Receptora de Votos constituida para la elección de la Directiva del sindicato aludido -Comité Ejecutivo y Consejo Consultivo del período 2022-2024-.
