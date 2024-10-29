@@ -1,0 +1,9 @@
+# Expediente 4806-2023
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 29 de octubre de 2024
+- Fuente: Gaceta Jurisprudencial No. 154
+
+Acción constitucional de amparo promovida por el Estado de Guatemala, por medio de la abogada de la Procuraduría General de la Nación, Heidy Andrea Ovalle Argueta, contra la Sala Quinta de la Corte de Apelaciones de Trabajo y Previsión Social. Acto reclamado: sentencia de tres de mayo de dos mil veintiuno, proferida por la Sala Quinta de la Corte de Apelaciones de Trabajo y Previsión Social, que confirmó la emitida por el Juzgado Tercero Pluripersonal de Trabajo y Previsión Social del departamento de Guatemala y, como consecuencia , declaró con lugar parcialmente la demanda ordinaria laboral promovida por Luis Alberto Girón Palma contra el Estado de Guatemala (autoridad nominadora: Ministerio de Salud Pública y Asistencia Social), y condenó al ente demandado al pago de compensación económica por vacaciones no gozadas del periodo del uno de julio de dos mil trece al treinta de junio de dos mil dieciocho, indemnización, aguinaldo, bonificación anual para trabajadores del sector privado y público, todas correspondientes por el periodo del siete de julio de dos mil once al treinta de junio de dos mil dieciocho, así como daños y perjuicios; absolviéndolo del pago de bonificación específica de Salud Pública, bonificación profesional, bono Acuerdo Gubernativo 66-2000, bono mensual del veinte por ciento (20%) sobre el sueldo base, bono del diez por ciento (10%) mensual de trabajadores del Ministerio de Salud Pública, bono exclusivo para puestos del Ministerio de Salud Pública, bono temporal por reestructuración “adtiva” , bono del veinticinco por ciento (25%) sobre el salario inicial, bono por antigüedad adicional por Pacto y costas judiciales.
