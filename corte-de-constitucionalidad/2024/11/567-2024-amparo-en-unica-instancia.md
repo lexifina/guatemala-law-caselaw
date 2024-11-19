@@ -1,0 +1,9 @@
+# Expediente 567-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: SIN LUGAR
+- Sentencia 19 de noviembre de 2024
+- Fuente: Gaceta Jurisprudencial No. 154
+
+Acción constitucional de amparo en única instancia promovida por Juan Carlos Guzmán Machorro contra el Presidente de la República de Guatemala. Acto reclamado: "la amenaza CIERTA, INMINENTE Y DETERMINADA de que, como consecuencia de las acciones y/o actitudes de la autoridad denunciada, en el ámbito de su respectiva competencia, se vulnere el Estado Constitucional de Derecho, al pretender publicar en el Diario de Centro América el procedimiento para la selección de ternas para ocupar el cargo de Gobernadores departamentales titulares y suplentes, con el cual se vulnera el marco legal vigente, considerando lo establecido en el artículo 42 del Decreto 114-97 del Congreso de la República, en donde se establece que el Presidente de la República nombrará a los gobernadores departamentales considerando los candidatos propuestos por los representantes de organizaciones no gubernamentales acreditados antes [sic] los consejos departamentales de desarrollo urbano y rural respectivos, y el Decreto 11-2002 Ley de Consejos de Desarrollo Urbano y Rural de Guatemala, en su artículo 9 donde se menciona la integración de los consejos departamentales de desarrollo , indicando, en sus literales de la e a la n quienes son los representantes de organizaciones no estatales y el [sic] en el artículo 10 de la misma ley, se establecen las funciones del consejo departamental de Desarrollo, en la literal k, de este artículo que literalmente dice (…) «Proponer al Presidente de la República las Ternas respectivas de candidatos de gobernador titular y gobernador suplente, en esta función solo tendrán voz y voto, los representantes a que se refiere las literales e y n del artículo 9 de esta ley».".
