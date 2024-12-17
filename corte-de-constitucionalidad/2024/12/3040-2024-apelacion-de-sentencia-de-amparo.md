@@ -1,0 +1,11 @@
+# Expediente 3040-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 17 de diciembre de 2024
+- Fuente: Gaceta Jurisprudencial No. 154
+
+Acción constitucional de amparo promovida por Cámara de Locutores Profesionales de Guatemala, por medio del presidente y representante legal Raúl Antonio Rodríguez Martínez y/o Carlos de Triana; Asociación Cronistas Deportivos, por medio del presidente de junta directiva y representante legal Julio Rodrigo Palacios Soto; Cronistas Deportivos Guatemaltecos, por medio del presidente de junta directiva y representante legal Ernesto Rafael Cañas Castillo; Asociación de Periodistas de Guatemala, por medio del presidente de junta directiva y representante legal Byron Boanerges Barrera Ortíz; Federación Guatemalteca de Escuelas Radiofónicas, por medio de la presidenta de junta directiva y representante legal, Luz Amanda Almazan Guerra, y Evelyn Blanck Espina de Figueroa, como parte del gremio de periodistas de Guatemala e integrante del “Colectivo de la Red Rompe el Miedo Guatemala” contra el Jefe de Sección de la Fiscalía Especial contra la Impunidad, José Rafael Curruchiche Cucul y la Fiscal Regional I del Área Metropolitana, Silvia Janeth García Guzmán, ambos del Ministerio Público. Acto reclamado :
+
+luego de la subsanación respectiva, señalaron expresamente como acto reclamado: “…la materialización de investigar las publicaciones realizadas por periodistas, columnistas del periódico requiriendo información de publicaciones desde el veintidós de julio de dos mil veintidós, hasta el treinta y uno de julio de dos mil veintitrés , situación que confirma la amenaza cierta y riesgo inminente de la utilización del derecho penal para la criminalización de la libertad de expresión, toda vez que en el requerimiento que realiza el Ministerio Público lo hace por el desempeño de su labor de proporcionar información y desde la libertad de expresión [de varios periodistas], así mismo [sic] la solicitud de control de jurisdiccional realizada por el ente encargado de la persecución penal al Juzgado Quinto Pluripersonal de Instancia Penal, Narcoactividad y Delitos contra el Ambiente, mismo que señala audiencia para el día dieciséis de junio de dos mil veintitrés a las catorce horas con treinta minutos para conocer la solicitud…”.
