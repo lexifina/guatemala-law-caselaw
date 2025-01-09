@@ -1,0 +1,9 @@
+# Expediente 4171-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 09 de enero de 2025
+- Fuente: Gaceta Jurisprudencial No. 155
+
+Acción constitucional de amparo promovida por Erick Franz Hernández Zepeda contra del Instituto Guatemalteco de Seguridad Social a través de su representante legal. Acto reclamado: señala como actos reclamados: a) “…el hecho de que a pesar de que soy PACIENTE CON ENFERMEDAD RENAL CRONICA GRADO 5, con trámite de procedimiento de cirugía de TRASPLANTE RENAL en la Unidad de nefrología del Instituto Guatemalteco de Seguridad Social y por ende con tratamiento y asistencia médica y con cita con el nefrólogo para el 29 de septiembre del presente año; de la noche a la mañana en forma ilegal y arbitraria se da por suspendido mi caso y por ende mi asistencia médica, toda vez que al llegar a mi cita el 29 de septiembre del presente año a las 7 horas, a la clínica de nefrología del IGSS de autonomía de la zona 9, ME NEGARON la asistencia médica y como consecuencia ‘NO ME DIERON LAS MEDICINAS’ que me ayudan a tener estabilizado mi organismo…”, y b) “…el hecho de que a principios de 2023, por parte de la Unidad de Nefrología del hospital de Autonomía de la zona 9 de esta ciudad, se me inscribió para ingresar al programa de cirugía de trasplante renal (…) Sin embargo, por causas que ignoro (…) se me informó por parte de la trabajadora social que se llama ARACELY, que el médico de nefrología del hospital de Autonomía tenía que elaborar ‘una hoja’ de traslado de mi persona dirigida al hospital de enfermedades de la zona 9, pero que al parecer no la había hecho en el tiempo y plazo que tienen establecido y por esa razón se había suspendido la cirugía renal, pero que además se daba mi caso por concluido sin que yo hubiera incurrido en ninguna causal para dar lugar a ello…”.
