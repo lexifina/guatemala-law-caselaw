@@ -1,0 +1,9 @@
+# Expediente 1498-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: CON LUGAR
+- Sentencia 23 de enero de 2025
+- Fuente: Gaceta Jurisprudencial No. 155
+
+Acción constitucional de amparo en única instancia promovida por Adelita Natareno Turcios contra la Corte Suprema de Justicia. Acto reclamado: “el silencio administrativo en demasía, por parte de la Corte Suprema de Justicia, ya que a la fecha no han resuelto mi petición de cancelación de mi indemnización por jubilación y pago de bono de buena conducta, toda vez que, solicité que se me cancelara mis prestaciones laborales , indemnización y bono de buena conducta que en derecho me correspondía, en la primera semana del mes de mayo de dos mil veintidós, acudí a Nominas y Planillas y se me entregó en dicha dependencia del Organismo Judicial un formulario para solicitar que se me pagara prestaciones laborales, indemnización y bono de buena conducta que en derecho me correspondía, lo cual presente ese mismo día pero no me quisieron dar copia, solo me dijeron que confiara en ellos y que de oficio ellos me cancelarían lo solicitado, con fecha treinta de enero de dos mil veintitrés se me canceló la cantidad de sesenta y un mil novecientos noventa y nueve quetzales con treinta y seis centavos (Q.61,999.36), en concepto de pago de prestaciones laborales, es el caso, Respetables Magistrados que realicé mi petición nuevamente en esa fecha, (SE INTERRUMPIÓ NUEVAMENTE LA PRESCRIPCIÓN DE MIS DERECHOS LABORALES) adjunto copia simple de mi solicitud [de diecinueve de enero de dos mil veintitrés], ya que en esta ocasión si les exigí mi copia respectiva ya que ellos tienen el formato, pero a la fecha no me han resuelto nada, afectándome en demasía en mis derechos económicos como persona de la tercera edad, teniendo un silencia administrativo en demasía”.
