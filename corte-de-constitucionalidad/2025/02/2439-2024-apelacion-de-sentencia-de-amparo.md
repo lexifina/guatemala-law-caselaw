@@ -1,0 +1,9 @@
+# Expediente 2439-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 13 de febrero de 2025
+- Fuente: Gaceta Jurisprudencial No. 155
+
+Acción constitucional de amparo promovida por el Estado de Guatemala, en defensa de los intereses de la Comisión Nacional de Energía Eléctrica, por medio del delegado, Mauricio Rolando Estrada Mendía, quien posteriormente fue sustituido por el abogado Manolo Orlando Churunel Guarcax, contra el Contralor General de Cuentas. Acto reclamado: el accionante expresamente manifestó que este consiste en la: “…amenaza cierta y determinada de la autoridad reclamada por la emisión de los oficios: a) DAS-05-0024-2023 de fecha 29 de junio de 2023 por medio del cual se designa un equipo de auditoría conformado por un auditor gubernamental, un coordinador gubernamental, un auditor gubernamental y un asistente gubernamental para que se constituyan en la Comisión Nacional de Energía Eléctrica con el objeto de practicar auditoría financiera y de cumplimiento; y b ) OF-001-DAS-05-AFC-2023 de fecha 11 de julio de 2023 por medio del cual se designa al equipo antes referido para practicar una auditoría financiera y de cumplimiento a la Comisión Nacional de Energía Eléctrica por el periodo comprendido del uno de enero al treinta y uno de diciembre de dos mil veintitrés, en contradicción con lo dispuesto en el último párrafo del artículo 2 del Decreto 31- 2002 del Congreso de la República, Ley Orgánica de la Contraloría General de Cuentas, artículos 4 y 5 de la Ley General de Electricidad, artículo 33 del Reglamento de la Ley General de Electricidad, atentando contra la independencia funcional que le fue conferida a la Comisión Nacional de Energía Eléctrica en el artículo 4 de la Ley General de Electricidad, cuerpo legal que crea y rige el actuar de la Comisión Nacional de Energía Eléctrica como Ley específica de la materia.”
