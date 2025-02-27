@@ -1,0 +1,9 @@
+# Expediente 2723-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: SIN LUGAR
+- Sentencia 27 de febrero de 2025
+- Fuente: Gaceta Jurisprudencial No. 155
+
+Acción constitucional de amparo en única instancia promovida por Walter Fabricio Rosales Hernández, en su calidad de Juez de Primera Instancia del Tribunal Primero de Sentencia Penal, Narcoactividad y Delitos contra el Ambiente del departamento de Alta Verapaz, contra la Corte Suprema de Justicia. Acto reclamado: la decisión del Pleno de la Corte Suprema de Justicia cuya fecha de emisión desconoce, así como el punto de acta en la cual quedó contenida, debido a que el medio de notificación que utilizó la autoridad cuestionada fue el oficio que firmó y que remitió el Secretario de esa Corte, identificado como “Ref. 59/Acta 13-2024/JCGT de fecha 05 de abril de 2024”, en la cual constan las partes conducentes de la resolución cuestionada: “… I. Con fundamento en los artículos 208 y 209 de la Constitución Política de la República de Guatemala y 22 de la Ley de la Carrera Judicial y el resultado de la evaluación del desempeño, la Corte Suprema de Justicia, realiza los siguientes nombramientos de nuevo período constitucional de Jueces de Primera Instancia: … Nombrar por un nuevo período constitucional en el cargo de Juez de Primera Instancia, contado a partir del treinta de abril de dos mil veinticuatro al veintinueve de abril de dos mil veintinueve, al abogado WALTER FABRICIO ROSALES HERNÁNDEZ, quien se desempeñará en el cargo de Juez de Primera Instancia (Vocal) del Tribunal de Sentencia Penal, Narcoactividad y Delitos contra el Ambiente del departamento de Escuintla, en sustitución del abogado Roberto Manuel Ángel Flores Rivera, quien fue trasladado a otra plaza. El presente nombramiento constituye movimiento definitivo…”.
