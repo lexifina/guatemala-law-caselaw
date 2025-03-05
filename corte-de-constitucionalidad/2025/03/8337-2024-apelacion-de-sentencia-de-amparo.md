@@ -1,0 +1,9 @@
+# Expediente 8337-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 05 de marzo de 2025
+- Fuente: Gaceta Jurisprudencial No. 155
+
+Acción constitucional de amparo promovida por Agropecuaria Cafepalma, Sociedad Anónima, por medio de la Mandataria Especial Judicial con Representación, Dora Angélica Guerra Meléndez, contra la Sala Cuarta de la Corte de Apelaciones de Trabajo y Previsión Social. Acto reclamado: sentencia de uno de junio del dos mil veintidós, emitida por la Sala cuestionada, que confirmó la proferida por el Juzgado Pluripersonal de Primera Instancia de Trabajo y Previsión Social del departamento de Suchitepéquez, que declaró con lugar parcialmente la demanda ordinaria laboral, promovida por: Domingo Xata Álvarez, Rosa Francisca Ris García, Armando Par Hernández, Mirian Azucena Tercero Ramírez, Jorge Esteban Queacain Quieju, Sara Pilar Xata Ris, José Miguel Xata Ris, María Ramírez Ris, Balbino Chavajay Hernández, Arturo Ris Franco, Juan Carlos Hernández Xata, Oscar Leonel Larios Leja, Mario Augusto López Pretzentin, Oscar Perechú Carrillo, Eulogio Hernández Macario, Esteban Chavajay Saquic, Mario Chavajay Saquic, Abraham Larios Suar, Victoriano León Chan, Martín Ajanel Queacain o Martin Queacain (único apellido), José Tercero Chavajay, Santos Valerio Chovojay Simón, Santos Par Hernández, Lucía López Tiño, Catarina Sarat Reynoso y, Herminia León Chivalan contra Agropecuaria Cafepalma, Sociedad Anónima, condenándola al pago de salarios pendientes de pago, bonificación incentivo para los trabajadores del sector privado, bonificación anual para trabajadores del sector privado y público, aguinaldo (todos correspondientes al periodo comprendido del uno de julio del dos mil quince al treinta de noviembre de dos mil dieciocho ) absolviéndola al pago de vacaciones, daños y perjuicios y costas judiciales;
