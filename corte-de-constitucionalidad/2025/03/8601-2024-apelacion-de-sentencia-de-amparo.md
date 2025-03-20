@@ -1,0 +1,9 @@
+# Expediente 8601-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 20 de marzo de 2025
+- Fuente: Gaceta Jurisprudencial No. 155
+
+Acción constitucional de amparo promovida por Carlos Enrique Rodríguez contra la Sala Primera de la Corte de Apelaciones de Trabajo y Previsión Social. Acto reclamado: auto de once de marzo de dos mil veintiuno dictado por la Sala cuestionada, que revocó el emitido por el Juzgado Octavo Pluripersonal de Trabajo y Previsión Social del departamento de Guatemala y, como consecuencia, declaró sin lugar las diligencias de reinstalación que Carlos Enrique Rodríguez promovió contra la Municipalidad de Villa Nueva del departamento de Guatemala
