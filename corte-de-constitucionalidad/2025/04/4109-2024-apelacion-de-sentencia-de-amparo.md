@@ -1,0 +1,9 @@
+# Expediente 4109-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 24 de abril de 2025
+- Fuente: Gaceta Jurisprudencial No. 156-1
+
+Acción constitucional de amparo promovida por el Partido Político Vamos por una Guatemala Diferente -VAMOS-, por medio del Secretario General, Víctor Alfredo Valenzuela Argueta, contra la Junta Electoral Departamental de Santa Rosa del Tribunal Supremo Electoral. Actos reclamados: el postulante expresamente señaló: i) “La negativa de la Junta Electoral Departamental de Santa Rosa del Tribunal Supremo Electoral de resolver una impugnación planteada por la Fiscal Departamental de la organización política que represento y que, de acogerse, dada la gravedad de los vicios denunciados, provoca la anulación y repetición de las elecciones para la Corporación Municipal de San Juan Tecuaco, Santa Rosa o en su caso el Reconteo de Votos para que se defina nueva planilla ganadora para integrar dicha Corporación Municipal con la exclusión de la caja de papeletas electorales que fue sustraída ilegalmente por el Presidente de la Junta Receptora de Votos y simpatizante de la Unidad Nacional de la Esperanza, lo cual garantizó ilegalmente el fraudulento resultado a favor ilegalmente de la planilla fraudulenta ganadora de la Unidad Nacional de la Esperanza.”, y ii) “La omisión de la citada Junta Electoral Departamental de Santa Rosa del Tribunal Supremo Electoral de remitir al Tribunal Supremo Electoral la impugnación, a efecto , resolviera sobre la Nulidad de la elección para integrar la Corporación Municipal de San Juan Tecuaco, Santa Rosa dada la sustracción ilegal de caja de papeletas electorales o en su caso ordene un reconteo de votos que garantice el respeto de la voluntad ciudadana y se define nueva planilla ganadora para integrar la citada Corporación Municipal de San Juan Tecuaco.”.
