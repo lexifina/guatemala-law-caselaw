@@ -1,0 +1,9 @@
+# Expediente 8270-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 22 de mayo de 2025
+- Fuente: Gaceta Jurisprudencial No. 156-1
+
+Acción constitucional de amparo promovida por la Empresa Portuaria Nacional Santo Tomás de Castilla, por medio de su Mandataria Especial Judicial y para Asuntos Administrativos con Representación, abogada Maritza Gricel Murcia, contra la Sala Mixta de la Corte de Apelaciones del departamento de Izabal. Acto reclamado: resolución de ocho de agosto de dos mil veintidós, dictada por la Sala cuestionada, que confirmó la decisión proferida por el Juzgado Pluripersonal de Primera Instancia de Trabajo y Previsión Social del departamento de Izabal, que declaró con lugar la solicitud de reinstalación que promovió María Isabel Alejos Torselli contra la Empresa Portuaria Nacional Santo Tomás de Castilla.

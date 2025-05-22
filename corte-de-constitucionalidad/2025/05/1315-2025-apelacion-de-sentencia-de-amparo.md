@@ -1,0 +1,9 @@
+# Expediente 1315-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 22 de mayo de 2025
+- Fuente: Gaceta Jurisprudencial No. 156-1
+
+Acción constitucional de amparo promovida por Walter Fabricio Rosales Hernández y Edgar Fidel Och Caal , contra la Junta de Disciplina Judicial de Apelación. Acto reclamado: “Resolución de 7 de agosto de 2024 dictada por la Junta de Disciplina Judicial de Apelación dentro del expediente identificado con el número 11 -2024 oficial II con base en la cual declaró con lugar el recurso de apelación interpuesto por la representación de la Supervisión General de Tribunales, revoca la decisión impugnada y, por ende, declara con lugar la denuncia presentada por Víctor Hugo del Pozo Coronado, Alcalde Municipal y miembro del concejo Municipal de la Municipalidad de Antigua Guatemala, departamento de Sacatepéquez contra Walter Fabricio Rosales Hernández –en esa oportunidad como Juez del Tribunal de Sentencia Penal, Narcoactividad y Delitos Contra el Ambiente del departamento de Alta Verapaz- y, Edgar Fidel Och Caal Juez del Tribunal de Sentencia Penal, Narcoactividad y Delitos Contra el Ambiente del departamento de Alta Verapaz, indicando dicha Junta de Apelación que, el Juez Walter Fabricio es autor de dos faltas disciplinarias graves contenidas en el artículo 41 literal e) de la Ley de la Carrera judicial por las razones consideradas y proporcionalidad indicada, sancionándolo con 7 días calendario de suspensión sin goce de salario y, en cuanto al Juez Edgar Fidel indicó dicha Junta de Apelación que es autor de una falta disciplinaria grave contenida en el artículo 41 literal e) de la Ley de la Carrera Judicial, por las razones consideradas se le sanciona con 3 días calendario de suspensión sin goce de salario”.
