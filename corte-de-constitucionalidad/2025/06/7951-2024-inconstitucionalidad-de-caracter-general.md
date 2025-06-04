@@ -1,0 +1,9 @@
+# Expediente 7951-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Inconstitucionalidad de Carácter General
+- Fallo: CON LUGAR
+- Sentencia 04 de junio de 2025
+- Fuente: Gaceta Jurisprudencial No. 156-1
+
+Acción de inconstitucionalidad de ley de carácter general parcial promovida por Jared Tohon Sipaque contra las frases “…o cualquier otro medio conocido por parte de personas individuales y /o jurídicas…” del artículo 1; “…o cualquier otro medio…” del artículo 2; “…o cualquier otro medio conocido…” del artículo 4; la disposición “a) Las empresas que prestan servicios de telecomunicaciones y, b) las empresas que prestan servicio de televisión por cable e internet y enlaces que reporten más de ocho mil usuarios, deben pagar en concepto de contribución de bienes municipales de uso común o no común para la instalación de infraestructura aérea o subterránea para la transmisión y distribución de los servicios de información y comunicación o cualquier otro medio conocido a las empresas de telecomunicaciones y las que presten servicios de televisión por cable e internet (…) Antenas (monopolos, tipo torre, mega poste) Q. 1,000.00, Unidad por año…” del artículo 6; y la frase “…de la infraestructura aérea o subterránea para la transmisión y distribución de los servicios de información y comunicación o cualquier otro medio conocido…” del artículo 7; todos contenidos en el Reglamento para la autorización e instalación en terrenos públicos o privados de infraestructura aérea o subterránea, para la transmisión de los servicios de información y comunicación en el municipio de Mixco, departamento de Guatemala, inserto en el Punto Cuarto del Acta 195-2018, que documenta la Sesión Pública Extraordinaria del Concejo Municipal de Mixco, departamento de Guatemala, celebrada el nueve de octubre de dos mil dieciocho y publicada en el Diario de Centro América el veintinueve de octubre de dos mil dieciocho.
