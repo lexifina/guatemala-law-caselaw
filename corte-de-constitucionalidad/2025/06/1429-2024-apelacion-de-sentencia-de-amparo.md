@@ -1,0 +1,9 @@
+# Expediente 1429-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 19 de junio de 2025
+- Fuente: Gaceta Jurisprudencial No. 156-1
+
+Acción constitucional de amparo promovida por Aurelia Coc, Margarita Ché Coc, Gerardo Xol Coc y Oscar Rax Coc [a quien se le nombró representante en común], quienes actúan en nombre propio y en calidad de representantes de la Comunidad Indígena Maya Q’eqchi Plan Grande, contra la Jueza del Juzgado Primero de Primera Instancia Penal de Mayor Riesgo Grupo “A” del departamento de Guatemala. Actos reclamados: i) la amenaza inminente provocada por la resolución de catorce de octubre de dos mil dieciséis, por la que el Juez del Juzgado de Primera Instancia Penal, Narcoactividad y Delitos contra el Ambiente del departamento de Izabal , declaró con lugar el recurso de reposición interpuesto por Inversiones Cobra, Sociedad Anónima y, como consecuencia, ordenó: i.a) el desalojo de todas las personas que se encuentren usurpando ilegalmente la finca denominada Plan Grande, ubicada en el municipio de El Estor, departamento de Izabal; y i .b) la inmediata aprehensión de Abelino Chub Caal, Martín Xi Cuz, Mateo Pop Yaxcal, Héctor Che Raz y las personas que sean sorprendidas en forma flagrante usurpando la finca en referencia; y ii) resolución de veintiuno de marzo de dos mil diecinueve, por la que la Jueza del Juzgado Primero de Primera Instancia Penal de Mayor Riesgo Grupo “A” del departamento de Guatemala –autoridad cuestionada– conminó al Juez de Paz del municipio de Morales , departamento de Izabal a dar cumplimiento a la orden de desalojo. Actuaciones contenidas en el proceso penal que se sigue contra múltiples personas por la posible comisión de los delitos de Usurpación agravada, Incendio, Coacción, Asociación ilícita y Agrupaciones ilegales de gente armada.
