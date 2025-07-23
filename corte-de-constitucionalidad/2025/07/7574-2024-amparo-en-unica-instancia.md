@@ -1,0 +1,9 @@
+# Expediente 7574-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: CON LUGAR
+- Sentencia 23 de julio de 2025
+- Fuente: Gaceta Jurisprudencial No. 157
+
+Acción constitucional de amparo en única instancia promovida por el Partido Unidad Nacional de la Esperanza, por medio de la Secretaria General del Comité Ejecutivo Nacional y Representante Legal, Sandra Julieta Torres Casanova, contra la Junta Directiva del Congreso de la República. Actos reclamados: a) la amenaza de que La Junta Directiva del Congreso de la República demore, retarde o rehúse conocer del oficio presentado el ocho de noviembre de dos mil veinticuatro y haga las comunicaciones correspondientes de ese oficio, dirigido al Presidente de la Junta Directiva y del Congreso de la República de Guatemala, por el que la Secretaria General del Comité Ejecutivo Nacional del Partido Político Unidad Nacional de la Esperanza - UNE- le ratifica la decisión de separar a los diputados Darwin Edgardo Ramírez Cameros, Víctor Hugo Cifuentes Delgado, José Adolfo Quezada Valdez , Marco Aurelio Mejía Alfaro, y Oscar Rolando Corleto Rivera, del bloque legislativo Unidad Nacional de la Esperanza por el Comité Ejecutivo Nacional del Partido Político Unidad Nacional de la Esperanza, por no encontrarse afiliados a dicha organización política, según decisión unánime contenida en el Acta 01-2024 del libro de sesiones del Comité Ejecutivo Nacional 37803, de trece de agosto de dos mil veinticuatro; y b) la amenaza de que La Junta Directiva del Congreso de la República no tome nota que los diputados Darwin Edgardo Ramírez Cameros, Víctor Hugo Cifuentes Delgado, José Adolfo Quezada Valdez, Marco Aurelio Mejía Alfaro, y Oscar Rolando Corleto Rivera , son diputados independientes y que les permita participar en reuniones de Jefes de Bloque, presidir Comisiones Ordinarias de Trabajo o actuar en representación del bloque legislativo Unidad Nacional de la Esperanza .
