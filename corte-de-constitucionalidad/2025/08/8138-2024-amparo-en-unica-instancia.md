@@ -1,0 +1,9 @@
+# Expediente 8138-2024
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: SIN LUGAR
+- Sentencia 21 de agosto de 2025
+- Fuente: Gaceta Jurisprudencial No. 157
+
+Acción constitucional de amparo en única instancia promovida por Deyanira Rodríguez Duarte contra la Corte Suprema de Justicia, Cámara Penal. Acto reclamado: sentencia de siete de mayo de dos mil veinticuatro, por la que la Corte Suprema de Justicia, Cámara Penal, declaró improcedente el recurso de casación que, por motivos de forma, promovió Deyanira Rodríguez Duarte contra la sentencia dictada por la Sala Primera de la Corte de Apelaciones del ramo Penal de Procesos de Mayor Riesgo y de Extinción de Dominio que, entre otras disposiciones, no acogió el recurso de apelación especial que, por motivos de forma y fondo, interpuso la ahora amparista contra el fallo dictado por el Tribunal Primero de Sentencia Penal, Narcoactividad y Delitos contra el Ambiente del departamento de Guatemala, que, entre otras disposiciones, la declaró responsable por los delitos de Asociaciones delictivas y Lavado de dinero u otros activos, imponiéndole las penas de diez años de prisión y multa de tres mil quetzales, así como diez años de prisión y dos millones ciento noventa y seis mil cincuenta quetzales, respectivamente. Lo anterior en el proceso penal seguido contra Manfredo Cordón por los delitos de Comercio, tráfico y almacenamiento ilícito, Asociaciones delictivas, Conspiración para el asesinato y Lavado de dinero u otros activos; Ronaldo Valentín Morales Pimentel, Carlos Fernando Ambrosio Martínez, Tomas Antonio Mencos Ortega por los delitos de Comercio, tráfico y almacenamiento ilícito y Asociaciones delictivas; Vitelio Leonel Lemus Ramos y Fernando López Petzey por el delito de Conspiración para el asesinato; y Deyanira Rodríguez Duarte, por los delitos de Asociaciones delictivas y Lavado de dinero u otros activos .
