@@ -1,0 +1,9 @@
+# Expediente 2783-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 08 de octubre de 2025
+- Fuente: Gaceta Jurisprudencial No. 158
+
+Proceso constitucional de la misma naturaleza promovido por Valores de Desarrollo, Sociedad Anónima por medio de su Administrador Único y Representante Legal, Ronny Patricio Aguilar Archila, contra el Juez del Juzgado Décimo Pluripersonal de Primera Instancia Civil del departamento de Guatemala. Actos reclamados: i) resolución de uno de agosto de dos mil veinticuatro emitida por el Juez del Juzgado Décimo Pluripersonal de Primera Instancia Civil del departamento de Guatemala –autoridad cuestionada–, que declaró sin lugar la revocatoria planteada contra la decisión de veinticuatro de julio de dos mil veinticuatro, que resolvió “no ha lugar a diligenciar” el medio de prueba –declaración de parte– que debía prestar Francisco Omar Mansilla Ortiz; ii) resolución de uno de agosto de dos mil veinticuatro, emitida por la autoridad denunciada por la que declaró sin lugar la revocatoria planteada contra la decisión de veinticuatro de julio de dos mil veinticuatro, que declaró “no ha lugar a diligenciar” el medio de prueba –declaración de testigos– de Oscar Emilio Gordillo Díaz; iii) resolución de uno de agosto de dos mil veinticuatro, emitida por el citado juez que declaró sin lugar la revocatoria planteada contra la decisión de veinticuatro de julio de dos mil veinticuatro, que declaró “no ha lugar a diligenciar” el medio de prueba –declaración de testigos– de Carlos Enrique Carrera Aragón. Actuaciones contenidas dentro del incidente de excepciones previas interpuestas en el juicio ejecutivo en la vía de apremio promovido por Francisco Omar Mansilla Ortiz contra Valores de Desarrollo, Sociedad Anónima.
