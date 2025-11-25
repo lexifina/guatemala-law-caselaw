@@ -1,0 +1,9 @@
+# Expediente 2979-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 25 de noviembre de 2025
+- Fuente: Gaceta Jurisprudencial No. 158
+
+Acción constitucional de amparo promovida por Desarrollos Cogua, Sociedad Anónima, por medio de su Administrador Único y Representante Legal, Hilmer Valdemar Zavala Sac y Hogares San Isidro, Sociedad Anónima, mediante su Administrador Único y Representante Legal, Manuel Alejandro Morales Cobar, en quien se unificó personería, contra la Junta Directiva de la Asociación de Vecinos de la Residencial Hacienda Real zona dieciséis. Acto reclamado: “la (…) prohibición emanada de la entidad recurrida tanto a la propietaria del inmueble como a la desarrolladora, representantes, personeros, trabajadores, así como a los contratistas, proveedores, y maquinaria necesaria para ingresar al proyecto habitacional CASCADAS DE SAN ISIDRO, ubicado en veintidós avenida “A” veinticuatro guion trece, Residenciales Portal San Isidro, zona dieciséis, municipio de Guatemala , departamento de Guatemala, a través de la garita de acceso de paso vehicular y peatonal administrada por la entidad recurrida ´por iniciativa propia´ siendo imposible accesar o ingresar por cualquier otro lugar, evitando el ingreso de una retroexcavadora marca CASE Super M, modelo dos mil siete, o cualquier otra que pueda ser usada en sustitución de dicha retroexcavadora, así como los camiones, pick ups, y otros vehículos con personal y materiales necesarios para la fundición y construcción de un Edificio, en dicho proyecto habitacional, el cual es desarrollado por Hogares San Isidro, Sociedad Anónima en terrenos propiedad de Desarrollos Cogua, Sociedad Anónima, (…) toda vez que a través de una policía privada al servicio de la entidad recurrida, se nos impide sin fundamento legal o factico seguir trabajando en el desarrollo de nuestras obras…”.
