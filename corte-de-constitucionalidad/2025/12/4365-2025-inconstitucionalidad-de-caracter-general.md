@@ -1,0 +1,9 @@
+# Expediente 4365-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Inconstitucionalidad de Carácter General
+- Fallo: CON LUGAR
+- Sentencia 17 de diciembre de 2025
+- Fuente: Gaceta Jurisprudencial No. 158
+
+Acción de inconstitucionalidad general parcial promovida por Distribuidora de Electricidad de Oriente, Sociedad Anónima, por medio de su Mandatario Especial Judicial y Administrativo con Representación, con cláusula especial, Luis Fernando Barrios Pérez, contra los segmentos: “Arrendamiento de servidumbre onerosa de los espacios terrestres que ocupan cada poste o mástil para la transmisión de fluidos por cada año Q .25.00”, regulado en el numeral 4; “Arrendamiento de servidumbre onerosa aérea o subterránea por metro lineal de cable, cables de alta o media tensión de electricidad o fibra de transmisión de fluidos por cada año Q .2.00”, previsto en el numeral 5, y “Por autorización de instalación de poste en la vía pública (cada uno) Q.25.00” establecido en el numeral 16, todos del artículo 6, que regula Arrendamiento de Bienes Municipales, y los incisos “a) Por construcción de infraestructura de alta tensión de energía eléctrica Q60,000.00”; “b) Por construcción de infraestructura de media tensión de energía eléctrica Q40,000.00”, y “c) Por construcción de cualquier tipo de torre de la Industria energética o fines dirigidos a la distribución, generación de la energía eléctrica o análogos no comprendidas en los incisos anteriores Q.30,000.00”, preceptuados en el numeral 2 del artículo 17 que regula Permisos y Autorizaciones, ambos del “Plan de Observancia General de Tasas, Rentas, Multas y demás Tributos para el municipio de San Pedro Pinula, departamento de Jalapa”, inserto en el Punto Segundo del Acta 33-2023 que documenta la sesión celebrada por el Concejo Municipal de esa localidad, el diecinueve de abril de dos mil veintitrés, y publicado en el Diario de Centro América el tres de mayo de dos mil veintitrés .
