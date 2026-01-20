@@ -1,0 +1,9 @@
+# Expediente 7421-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 20 de enero de 2026
+- Fuente: Gaceta Jurisprudencial No. 159
+
+Acción constitucional de amparo promovida por Cygnet Holdings Inc., por medio de su Mandatario Especial Judicial con Representación, Alejandro Solares Morales, contra la Juez “B” del Juzgado Séptimo Pluripersonal de Primera Instancia Penal, Narcoactividad y Delitos contra el Ambiente del departamento de Guatemala. Acto reclamado: resolución de dieciséis de enero de dos mil veinticinco, por la que la Juez “B” del Juzgado Séptimo Pluripersonal de Primera Instancia Penal, Narcoactividad y Delitos contra el Ambiente del departamento de Guatemala, declaró sin lugar el recurso de reposición interpuesto por la amparista contra la decisión por la que fue desestimada la denuncia que presentó contra Carlos Eduardo Toriello Aramburú, Gustavo Castañeda De León , María Alejandra Toriello Castañeda, María Elena Toriello Aramburú, Higinio Ramón López Cano, Rogelio Salvador Domínguez García, Eco Young & Rubicam, Sociedad Anónima, En Foco, Sociedad Anónima, Compugraf, Sociedad Anónima, Consejeros de Negocios, Sociedad Anónima, Muti, Sociedad Anónima, Toca, Sociedad Anónima, Consejeros de Comunicación, Sociedad Anónima, Oleon, Sociedad Anónima, Espectáculos Creativos, Sociedad Anónima, Pangea Grupo de Comunicaciones Mercadológicas, Sociedad Anónima, Instalaciones Logísticas, Sociedad Anónima, Eje Producciones, Sociedad Anónima, Grupo Alegoria, Sociedad Anónima, Eco, Sociedad Anónima Capital Variable y Eco, Sociedad Anónima, todas a través de sus representantes legales, por la posible comisión de los delitos de Estafa mediante informaciones contables, Caso especial de estafa, Hurto agravado, Manipulación de información, Apropiación y retención indebidas, Lavado de dinero u otros activos y Conspiración.
