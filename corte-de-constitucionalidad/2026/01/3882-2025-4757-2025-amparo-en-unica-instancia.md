@@ -1,0 +1,9 @@
+# Expediente 3882-2025, 4757-2025, 4816-2025 y 4898-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: SIN LUGAR
+- Sentencia 21 de enero de 2026
+- Fuente: Gaceta Jurisprudencial No. 159
+
+Acciones constitucionales de amparo en única instancia promovidas por Miguel Estuardo Barrios Martínez , Fernando Linares-Beltranena y Julio César López Oliva, en nombre propio y en calidad de Coronel de Infantería Diplomado en Estado Mayor, contra el Presidente de la República de Guatemala. Actos reclamados: i) Miguel Estuardo Barrios Martínez indicó: “… el riesgo y la amenaza inminente y cierta que representa que el Ministro de la Defensa Nacional, General de División Henry David Saenz Ramos y el Jefe del Estado Mayor de la Defensa Nacional, General de División Hermelindo Choz Soc continúen en sus cargos después de que cumplan con 33 años en el servicio activo en el Ejército de Guatemala …”; ii) Miguel Estuardo Barrios Martínez y Julio César López Oliva, en idénticos términos señalaron “… La permanencia en el cargo de Ministro de la Defensa Nacional del General de División Henry David Saenz Ramos quien ya cumplió 33 años en el servicio activo en el Ejército de Guatemala, pero continúa en el cargo de manera ilegal e ilegítima, sin que el Presidente de la República y Comandante General del Ejército, asumiendo una actitud omisa, derogue el Acuerdo Gubernativo por el cual fue nombrado en el cargo y revoque el nombramiento del Ministro de la Defensa Nacional, General de División Henry David Saenz Ramos …”, y iii) Fernando Linares-Beltranena, señaló la decisión unilateral del Presidente de la República de mantener en el cargo de Ministro de la Defensa Nacional al General de División del Ejército en condición de apresto, Henry David Saenz Ramos, quien desde el veintisiete de junio del año en curso no tiene las calidades que desde la Constitución y la ley se exigen para el ejercicio de dicho cargo.
