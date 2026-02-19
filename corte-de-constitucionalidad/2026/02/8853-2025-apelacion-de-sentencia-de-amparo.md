@@ -1,0 +1,9 @@
+# Expediente 8853-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 19 de febrero de 2026
+- Fuente: Gaceta Jurisprudencial No. 159
+
+Acción constitucional de amparo promovida por la Municipalidad de Almolonga del departamento de Quetzaltenango, por medio de su Mandatario Judicial Especial con Representación, abogado Felipe Isaías de León Vásquez, contra el Juez “A” del Juzgado Pluripersonal de Primera Instancia de Trabajo y Previsión Social y Económico Coactivo del departamento de Quetzaltenango. Acto reclamado: resolución de veintiuno de agosto de dos mil veinticinco, dictada por el Juez “A” del Juzgado Pluripersonal de Primera Instancia de Trabajo y Previsión Social y Económico Coactivo del departamento de Quetzaltenango, que declaró sin lugar el recurso de revocatoria interpuesto por la Municipalidad de Almolonga departamento de Quetzaltenango contra la decisión de veintiocho de julio de dos mil veinticinco, que estimó que, ante la negativa de la entidad empleadora de reinstalar al denunciante , dispuso: i) incrementar la multa al cincuenta por ciento, misma que deberá hacer efectiva dentro del tercer día de notificada la resolución, bajo apercibimiento que de no cumplir, se procederá al cobro judicial; ii) que cumpla con reinstalar al denunciante y que, una vez reinstalado, se le haga efectivo el pago de salarios y demás prestaciones dejadas de percibir por el trabajador; y iii) de persistir en la desobediencia de cumplir con la orden de reinstalación , hará efectivo el apercibimiento de certificar lo conducente al Ministerio Público. Lo anterior, dentro del incidente de reinstalación que César Giovanni Rodríguez Crisóstomo promovió contra la Municipalidad de Almolonga, del departamento de Quetzaltenango.
