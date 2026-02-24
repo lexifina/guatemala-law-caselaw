@@ -1,0 +1,9 @@
+# Expediente 7013-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Inconstitucionalidad de Carácter General
+- Fallo: CON LUGAR
+- Sentencia 24 de febrero de 2026
+- Fuente: Gaceta Jurisprudencial No. 159
+
+Acción de inconstitucionalidad general parcial promovida por María Eugenia de la Vega Cruz, contra los párrafos: i) “Poste (independientemente del material que se trate y a una altura máxima de 12 metros) – Unidad – Q.800.00” del artículo 12 del epígrafe “TASA MUNICIPAL”, y ii) “Tasa Administrativa anual por Antena o Torre Telefónica (Monopolos, tipo torre y mega poste) - Unidad - Q.1,000.00”, “Tasa Administrativa anual por Poste (De madera, concreto, metal, galvanizado hexagonal) - Unidad - Q.100.00”; "Tasa administrativa anual por Fibra Óptica, cable de telefonía y Tv - Metro Lineal - Q.2.00", “Tasa administrativa anual por Estructura que contenga equipo de transmisión de datos - Unidad - Q.1,000.00”, “Tasa administrativa anual por Canalización o ducto - Metro Lineal Q.2.00”, “Tasa administrativa anual por Pozos - Unidad - Q.150.00”, “Tasa administrativa anual por Cajas de Registro - Unidad - Q.75.00”, “Tasa administrativa anual por Armarios - Unidad - Q.300.00” y, “Tasa administrativa anual por Pedestales - Unidad - Q.50.00”, del artículo 13 del epígrafe “TASA ADMINISTRATIVA”, del "Reglamento de Autorización, Construcción, Instalación y/o Uso de Antenas, Postes, Cableado y Fibra Óptica, para la Comercialización de los Servicios de Telecomunicaciones y Energía Eléctrica Privada para el Mantenimiento , Conservación y Ornato de Banquetas y Calles del Municipio de Patzún, departamento de Chimaltenango ", inserto en el punto cuarto del Acta 30-2025 de la sesión extraordinaria del Concejo Municipal de Patzún del departamento de Chimaltenango, celebrada el veintitrés de julio de dos mil veinticinco y publicado en el Diario de Centro América el trece de agosto del mismo año.
