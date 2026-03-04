@@ -1,0 +1,9 @@
+# Expediente 7969-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 04 de marzo de 2026
+- Fuente: Gaceta Jurisprudencial No. 159
+
+Acción constitucional de amparo promovida por Byron Giovanni López Rivera y Marta María Rivera Ortega, contra el Registrador del Segundo Registro de la Propiedad. Actos reclamados: a) sexta inscripción de derechos reales de dominio de la finca inscrita en el Segundo Registro de la Propiedad con el número doscientos sesenta y cinco mil ciento treinta (265,130), folio ciento diez (110), libro seiscientos cuatro (604) de Quetzaltenango, en la que se hizo constar que Byron Giovanni López Rivera -amparista-, mediante escritura pública número doce (12), autorizada en la ciudad de Guatemala, el veintitrés de enero de dos mil diecisiete por la notaria Yubisa Lisbette Palma de Paz, celebró contrato de compraventa de bien inmueble a favor de Salvador Justino López Macario; b) séptima inscripción de derechos reales de dominio de la finca antes relacionada, en la que se hizo constar que conforme el primer testimonio de la escritura pública descrita, Marta María Rivera Ortega -amparista-, vendió a favor de Salvador Justino López Macario el usufructo vitalicio reservado a su favor; c) octava inscripción de derechos reales de dominio, en la cual se consignó la venta de la finca relacionada que Salvador Justino López Macario realizó a favor de Freddy Antonio Santizo Mikery, con base en la escritura pública número ochenta y seis autorizada en la ciudad de Quetzaltenango el nueve de septiembre de dos mil veintitrés, por el notario Carlos Moisés de León García, y d) primera inscripción de desmembraciones y cancelaciones, en la que la autoridad incoada ordenó la cancelación total de las inscripciones cinco y siete de usufructo por haberse reunido las calidades de usufructuario y propietario en una misma persona.
