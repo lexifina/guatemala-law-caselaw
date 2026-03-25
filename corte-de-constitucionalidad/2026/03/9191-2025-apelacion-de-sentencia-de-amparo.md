@@ -1,0 +1,9 @@
+# Expediente 9191-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 25 de marzo de 2026
+- Fuente: Gaceta Jurisprudencial No. 159
+
+Acción constitucional de amparo promovida por Ángel Guillermo Morales Mendoza, contra la Junta Directiva de la Asociación de Vecinos de la Residencial Hacienda Real, zona dieciséis de Guatemala. Actos reclamados: medida de hecho consistente en: i) inhabilitación por parte de la autoridad impugnada, de las tarjetas de ingreso que tiene vinculadas con la residencia que es de su propiedad y que se sitúa en el Residencial Hacienda Real y su negativa a habilitarlas nuevamente; ii) la negativa de la autoridad impugnada de permitir el ingreso a las personas que tratan de acceder al Residencial Hacienda Real y que se dirigen a los locales ubicados en la plaza comercial; plaza que es de su propiedad, simplemente porque se conducen en motocicleta, o por la clase de trabajador que son, o porque tratan de ingresar a un horario que arbitrariamente han impuesto y en el que supuestamente no está permitido el ingreso; iii) la negativa de la autoridad a permitir el ingreso a las personas que tratan de acceder al Residencial Hacienda Real y que se dirigen a los locales ubicados en la plaza comercial, que es de su propiedad , porque dicha plaza no está asociada a la Asociación de Vecinos del Residencial Hacienda Real zona dieciséis, y iv) la negativa a exhibir o entregar el documento en el que supuestamente se documentó el acuerdo que contiene las disposiciones relativas a la habilitación de las tarjetas de ingreso al residencial, a la prohibición del ingreso de personas conducidas en motocicleta y al horario de ingreso, al exigirle que debe estar asociado a la Asociación de Vecinos del Residencial Hacienda Real zona dieciséis.
