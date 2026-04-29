@@ -1,0 +1,9 @@
+# Expediente 5614-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: SIN LUGAR
+- Sentencia 29 de abril de 2026
+- Fuente: Gaceta Jurisprudencial No. 160
+
+Acción constitucional de amparo en única instancia promovida por el Ministerio Público, por medio de la Fiscalía Contra el Crimen Organizado, contra la Corte Suprema de Justicia, Cámara Penal. El postulante actuó con el patrocinio del agente fiscal William Alexander García González. Acto reclamado: auto de veinticuatro de junio de dos mil veinticinco, mediante el cual la autoridad cuestionada rechazó el recurso de casación, por motivo de forma , interpuso el Ministerio Público, por medio de la Fiscalía Contra el Crimen Organizado –postulante–, contra la resolución dictada por la Sala Tercera de la Corte de Apelaciones del ramo Penal, Narcoactividad y Delitos contra el Ambiente que declaró con lugar los recursos de apelación que interpusieron los sindicados Julio César Ordóñez Montenegro, Edin Homero Velásquez Escobedo, Herbert Oswaldo Hernández Castellanos, Edgar Estuardo Ramírez Sánchez, Oscar Francisco Pineda Garay, Erwin Rafael Méndez Tello, Estuardo Mario Gamalero Cordero , Sergio Eduardo Romano Monzón, Raúl Estuardo Zapata Zelaya y Erbin Danilo Sagastume Portillo, contra el auto que declaró sin lugar la cuestión prejudicial promovida por Herbert Oswaldo Hernández Castellano, como consecuencia, declaró con lugar el referido obstáculo a la persecución penal, en el proceso de esa naturaleza seguido en contra de los mencionados por los delitos de Incumplimiento de deberes, Caso especial de estafa , Falsificación de documentos privados, Apropiación y retención indebidas, Acusación y denuncias falsas , Simulación de delito, Falsa acusación por delito privado, Encubrimiento propio, Conspiración para el lavado de dinero u otros activos, Malversación, Asociación ilícita y estafa propia.
