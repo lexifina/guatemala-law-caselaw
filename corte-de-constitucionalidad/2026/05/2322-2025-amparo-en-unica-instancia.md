@@ -1,0 +1,9 @@
+# Expediente 2322-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: SIN LUGAR
+- Sentencia 13 de mayo de 2026
+- Fuente: Gaceta Jurisprudencial No. 160
+
+Acción constitucional de amparo en única instancia promovida por Sandra Julieta Torres Casanova, en su calidad de Secretaria General del Comité Ejecutivo Nacional y Representante Legal del Partido Político Unidad Nacional de la Esperanza (UNE), contra la Junta Directiva del Congreso de la República de Guatemala. Acto reclamado: la negativa de la Junta Directiva del Congreso de la República de Guatemala -autoridad objetada- de conocer y hacer las comunicaciones correspondientes en relación al oficio presentado el diez de marzo de dos mil veinticinco , dirigido al Presidente de la Junta Directiva y del Congreso de la República de Guatemala, firmado por Sandra Julieta Torres Casanova, en su calidad de Secretaria General del Comité Ejecutivo Nacional y Representante Legal del Partido Político Unidad Nacional de la Esperanza (UNE) -postulante-, mediante el cual se comunicó la decisión de separar a los diputados Ervin Adim Maldonado Molina, León Felipe Barrera Villanueva y César Augusto Fión Morales, del bloque legislativo del Partido Político Unidad Nacional de la Esperanza (UNE), por no encontrarse afiliados a tal organización política, decisión contenida en el acta cero cuatro – dos mil veinticinco (04-2025), del libro de sesiones del Comité Ejecutivo Nacional número treinta y siete mil ochocientos tres (37803) y que les permita participar en reuniones de Jefes de Bloque, Presidir Comisiones ordinarias de trabajo o actuar en representación del Bloque Legislativo Unidad Nacional de la Esperanza (UNE), aun cuando fueron separados de dicho bloque y no pertenecen al partido político en cuestión.
