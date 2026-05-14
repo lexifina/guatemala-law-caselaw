@@ -1,0 +1,9 @@
+# Expediente 1496-2026
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: SIN LUGAR
+- Sentencia 14 de mayo de 2026
+- Fuente: Gaceta Jurisprudencial No. 160
+
+Acción constitucional de amparo promovida por el Estado de Guatemala, por medio de la abogada de la Procuraduría General de la Nación, Kenia Yecenia Santos Santos, en quien delegó su representación, contra la Sala Tercera de la Corte de Apelaciones de Trabajo y Previsión Social. Acto reclamado: sentencia de catorce de marzo de dos mil veintidós, por la que la autoridad cuestionada confirmó la emitida por el Juez Quinto Pluripersonal de Trabajo y Previsión Social del departamento de Guatemala, que declaró con lugar parcialmente la demanda ordinaria laboral promovida por Oscar Moisés Orozco Xeu, contra el Estado de Guatemala (autoridad nominadora: Ministerio de Finanzas Públicas) y, como consecuencia, lo condenó al pago de los salarios dejados de percibir o la diferencia salarial correspondiente al periodo laborado comprendido de la siguiente forma: a) El primero, del uno de enero de dos mil seis al quince de septiembre de dos mil diez, por la diferencia restante entre lo devengado en el puesto nominal de trabajador operativo IV y el puesto funcional de asistente profesional II; b) El segundo, comprendido del dieciséis de septiembre de dos mil diez al treinta y uno de octubre de dos mil dieciocho (en congruencia con la fecha solicitada por el demandante), por la diferencia restante entre lo devengado en el puesto nominal de técnico profesional III y el puesto funcional de asistente profesional II; c) sin lugar parcialmente la demanda, en cuanto a los salarios dejados de percibir o la diferencia salarial por el periodo del once de agosto al treinta y uno de diciembre de dos mil cinco y la petición de la asignación de la plaza solicitada.

@@ -1,0 +1,9 @@
+# Expediente 588-2026
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Apelación de Sentencia de Amparo
+- Fallo: CON LUGAR
+- Sentencia 14 de mayo de 2026
+- Fuente: Gaceta Jurisprudencial No. 160
+
+Acción constitucional de amparo promovida por el Estado de Guatemala, por medio del abogado de la Procuraduría General de la Nación, Edwin Rolando Castillo Carrillo, contra el Juzgado Pluripersonal de Primera Instancia de Trabajo y Previsión Social del departamento de Sacatepéquez. Acto reclamado: la resolución de quince de enero de dos mil veinticinco, emitida por la Jueza “A” del Juzgado Pluripersonal de Primera Instancia de Trabajo y Previsión Social del departamento de Sacatepéquez, en la fase ejecutiva del juicio ordinario laboral que Juan Francisco Miculax Miculax promovió contra el Estado de Guatemala –autoridad nominadora: Ministerio de Salud Pública y Asistencia Social– que hizo efectivo el apercibimiento y ordenó certificar a la Contraloría General de Cuentas, para lo que corresponda contra el responsable del incumplimiento a lo ordenado, en resolución de veintiséis de noviembre de dos mil veinticuatro.

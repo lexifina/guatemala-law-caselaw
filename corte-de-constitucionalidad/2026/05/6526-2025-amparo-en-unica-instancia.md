@@ -1,0 +1,9 @@
+# Expediente 6526-2025
+
+- Tribunal: Corte de Constitucionalidad
+- Proceso: Amparo en Única Instancia
+- Fallo: SIN LUGAR
+- Sentencia 14 de mayo de 2026
+- Fuente: Gaceta Jurisprudencial No. 160
+
+Acción constitucional de amparo en única instancia promovida por Serwing André Gramajo Matzuy, abogado defensor de Christian Antonio Peña, Sandra Yaneth Leiva Morales, Alicia Abigail Pérez Castillo y Alberto Gómez de León contra la Corte Suprema de Justicia, Cámara Penal. Acto reclamado: auto de uno de octubre de dos mil veinticuatro, que rechazó el recurso de casación, por motivos de forma y fondo, interpuesto por los procesados Christian Antonio Peña, Sandra Yaneth Leiva Morales, Alicia Abigail Pérez Castillo y Alberto Gómez de León contra la sentencia dictada por la Sala Quinta de la Corte de Apelaciones del ramo Penal, Narcoactividad y Delitos contra el Ambiente del departamento de Quetzaltenango, que no acogió los recursos de apelación especial que interpusieron por motivos de forma y fondo, contra el fallo proferido por el Tribunal de Sentencia Penal , Narcoactividad y Delitos contra el Ambiente en Procesos de Mayor Riesgo de Quetzaltenango que, entre otros sindicados, los declaró, a: i) Sandra Yaneth Leiva Morales, responsable del delito de Encubrimiento de hechos de secuestro y le impuso la pena de veinte años de prisión; ii) Christian Antonio Peña, responsable del delito de Conspiración para cometer plagio o secuestro y le impuso la pena de veinticinco años de prisión; iii) Alicia Abigail Pérez Castillo, responsable del delito de Secuestro y Asociación ilícita y le impuso la pena total de treinta y un años de prisión; y iv) Alberto Gómez de León, responsable de los delitos de Secuestro, Asesinato, Conspiración para cometer plagio o secuestro y Asociación ilícita y le impuso la pena total de ochenta y un años de prisión .
