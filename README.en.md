@@ -10,5 +10,5 @@ the date and the Gaceta's summary, and one commit per decision at 12:00 America/
 See [`STRUCTURE.md`](STRUCTURE.md).
 
 Protected matters are left out: any summary that mentions minors, family matters (maintenance, divorce, custody,
-paternity, adoption), sexual offences or violence against women. Private repository. Part of
+paternity, adoption), sexual offences or violence against women. Part of
 [lexifina/global-law](https://github.com/lexifina/global-law).
