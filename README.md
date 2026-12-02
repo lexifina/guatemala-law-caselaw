@@ -9,5 +9,5 @@ fecha y el resumen de la Gaceta, y un commit por decisión a las 12:00 de Americ
 (trailer `Decided:`; la primera carga, Gacetas 153-160, agrupó las decisiones por día). Gacetas 119-160 (2016-2026). Véase [`STRUCTURE.md`](STRUCTURE.md).
 
 No se incluyen los asuntos protegidos: los que mencionan a menores de edad, la familia (alimentos, divorcio, guarda,
-paternidad, adopción), delitos sexuales o la violencia contra la mujer. Repositorio privado. Parte de
+paternidad, adopción), delitos sexuales o la violencia contra la mujer. Parte de
 [lexifina/global-law](https://github.com/lexifina/global-law).
